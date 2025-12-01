@@ -1,0 +1,39 @@
+<ModifierDefs><List>
+
+	<Modifier Name="Nihilism_Gong_Body" Type="Normal">
+		<DisplayName>Nihilism_Gong_Body</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="50000000"/><!--寿元-->
+			<li Name="NpcFight_BaseHitChance" AddV="50000000"/><!--战斗命中-->
+			<li Name="NpcFight_BaseDodgeChance" AddV="50000000"/><!--战斗闪避-->
+			<li Name="FatigueConsumeConstant" AddP="-1"/><!--精力消耗速度加成-->
+			<li Name="NutritionConsumeConstant" AddP="-1"/><!--食物消耗速度加成-->
+			<li Name="WaterConsumeConstant" AddP="-1"/><!--饮水消耗速度加成-->
+			<li Name="HappyConsumeConstant" AddP="-1"/><!--娱乐消耗速度加成-->
+			<li Name="BodyPractice_SuperPartAddp_AtkPower" AddV="50000000"/>
+			<li Name="BodyPractice_SuperPartAddp_DefPower" AddV="50000000"/>
+			<li Name="BodyPractice_SuperPartAddp_AtkRate" AddV="50000000"/>
+			<li Name="BodyPractice_SuperPartAddp_DefRate" AddV="50000000"/>
+			<li Name="BodyPratice_SuperPartCostAddP" AddV="-50000000"/>
+		
+			<li Name="BodyPratice_BodyStrong" AddV="50000000"/>
+			<li Name="BodyPratice_QuenchingSpeed" AddV="50000000"/>
+			<li Name="BodyPratice_BodyRecover" AddV="50000000"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="50000000"/>
+			<li Name="BodyPratice_RecoverZhenQi" AddV="50000000"/>
+			<li Name="BodyPractice_MaxFoodAddtion" AddV="-50000000"/>
+
+			<li Name="NutritionToJingYuanK" AddV="50000000"/>
+
+			<li Name="WorldMapFlySpeedAddP" AddV="50000000"/>
+			<li Name="ToleranceTMin" AddV="-50000000"/>
+			<li Name="ToleranceTMax" AddV="50000000"/>
+		</Properties>
+	</Modifier>
+
+
+
+</List></ModifierDefs>

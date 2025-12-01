@@ -1,0 +1,10 @@
+<FabaoFormulas><List>
+	<Fabao Name="Item_MiBao_Nihilism">
+		<Normal>0</Normal>
+		<ItemName>Item_MiBao_Nihilism</ItemName>
+		<Level>10000</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	
+</List></FabaoFormulas>

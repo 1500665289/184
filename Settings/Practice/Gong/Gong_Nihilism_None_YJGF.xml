@@ -1,0 +1,166 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_Nihilism_None_YJGF"><!--功法ID-->
+		<DisplayName>异界功法</DisplayName><!--功法显示名字-->
+		<Desc>来自异界的功法，在此地无法全力施展，其内神通也皆被天道所抹去……</Desc>
+		<SelectDesc>此功法神乎其技，只需修行便可横行于世间，是否进行修炼？</SelectDesc>
+		<FiveBaseNeed>8,8,8,8,8</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Hide>3</Hide>
+		<Skill> <!--飞升后可用技能--><!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Stages>
+			<Stage Name="Stage1" Level="3"><!--炼气期为Level=“1-3"-->
+					<DisplayName>未知</DisplayName>
+				<Desc>异界的突破方法，但是在此地却化为了雷劫。</Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Qi</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Qi</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Qi</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Qi</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6"><!--结丹期为Level=“3-6"-->
+				<DisplayName>未知</DisplayName>
+				<Desc>异界的突破方法，但是在此地却化为了雷劫。</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan1</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan1</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan1</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage3" Level="9"><!--金丹期为Level=“7-9"-->
+				<DisplayName>未知</DisplayName>
+				<Desc>异界的突破方法，但是在此地却化为了雷劫。</Desc>
+				<Value>30000000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan2</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan2</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan2</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage4" Level="12"><!--元神期为Level=“10-12"-->
+				<DisplayName>未知</DisplayName>
+				<Desc>异界的突破方法，但是在此地却化为了雷劫。</Desc>
+				<Value>300000000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_God</AddModifier>
+					</Neck>
+					<Neck Location="0.4" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_God</AddModifier>
+					</Neck>
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的突破方法，但是在此地却化为了雷劫。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_God</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Die">
+						<DisplayName>未知</DisplayName>
+						<Desc>[color=#D06508]异界的成仙之法，但是在此地却无法施展。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_God2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+		</Stages>
+	</Gong>
+</List></Gongs>

@@ -1,0 +1,211 @@
+<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_Nihilism_Gone">
+		<ThingName>《烬灭归墟诀》</ThingName>
+		<MaxStack>1</MaxStack>
+		<TexPath>res\Sprs\object\object_yuepu01</TexPath>	
+		<Desc>记载着《烬灭归墟诀》的密卷，上面的文字看上去莫名其妙，每位修行者参悟到的东西似乎都大不相同，其甚至有赋予天命之力……</Desc>	
+		<Beauty>100</Beauty>
+		<Rate>100</Rate>
+		<ElementKind>None</ElementKind>
+		<Flammability>
+			<Flammability>0</Flammability>
+		</Flammability>
+		<IllustratedHandLabel>Curiosity</IllustratedHandLabel>
+		<Item Lable="Treasure">	
+			<NotFengshuiItem>1</NotFengshuiItem>
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>诀</FabaoSuffix>				
+			<Equip>
+				<ToolModifier>Gong_Nihilism_Zero</ToolModifier>
+			</Equip> 
+			<PhysicalLables>
+				<li>Item_Nihilism_Stone</li>
+			</PhysicalLables>
+		</Item>
+		<StoryBnts>
+			<li Name="查阅" Desc="尝试查阅" Story="Story_Item_Nihilism_Gonefa" Cost="1" Icon="res/Sprs/ui/icon_hand" Appoint="3"/>
+		</StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Nihilism_Stone" Parent="RockBase">
+		<TexPath>res\Sprs\object\object_lingjing01</TexPath>
+		<ThingName>烬灭归墟结晶</ThingName>	
+		<Desc>分身消散而凝聚的结晶体，服用可以永久增强对灵气的亲和。</Desc>
+		<Rate>100</Rate>
+		<Beauty>100</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Item Lable="LingStone">
+			<NotFengshuiItem>1</NotFengshuiItem>
+			<NotRandom>1</NotRandom>
+			<Prices>
+				<TalkType>2</TalkType>
+				<BaseCount>5</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="0"/>
+					<SalePrice Value="500000000" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="0" />
+					<SalePrice Value="500000000" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="0" />
+					<SalePrice Value="500000000" />
+				</li>
+			</Prices>
+			<PhysicalLables>
+				<li>Item_Nihilism_Stone</li>
+			</PhysicalLables>
+			<BeMaterial>
+					<NamePrefix>归墟烬灭结晶</NamePrefix>
+					<CostMultiplier>1</CostMultiplier>
+
+					<RateWhenBeMain>7</RateWhenBeMain>
+					<WorkSpeedCoefficientWhenBeMain>1.8</WorkSpeedCoefficientWhenBeMain>
+
+					<BeautyWhenBeMain>12</BeautyWhenBeMain>
+					<ElementPowerWhenBeMain>0</ElementPowerWhenBeMain>
+			</BeMaterial>
+			<Elixir>
+				<Ling>0</Ling>
+				<Modifier>Item_Nihilism_Stone</Modifier>
+			</Elixir>
+		</Item>
+		<Ling>
+			<AddionLing>0</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+			
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>         
+			<Radius>1</Radius>
+			<Failing>0</Failing>
+			<FailRadius>0</FailRadius>
+		</Element>
+		<Light>
+			<Value>50</Value>
+			<Failing>0.6</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>3</Radius>
+			<Color>00000000</Color>
+		</Light>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Nihilism_Clothes" Parent="Item_SP_Clothes1">
+		<ThingName>烬灭归墟袍</ThingName>
+		<TexPath>res/Sprs/object/object_huafushangyi01</TexPath>
+		<Desc>凝聚着烬灭归墟之力的法衣，穿着可提高灵气回复能力。</Desc>
+		<Rate>100</Rate>
+		<Beauty>100</Beauty>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Item Lable="Clothes">
+			<NotFengshuiItem>1</NotFengshuiItem>
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>8</ModelID>
+				<ToolModifier>Gong_Nihilism_Zero</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Nihilism_Trousers" Parent="Item_SP_Trousers1">
+		<ThingName>烬灭归墟裳</ThingName>
+		<TexPath>res/Sprs/object/object_huafukuzi01</TexPath>
+		<Desc>凝聚纯阳之力的法衣，穿着可提高灵气回复能力，并可使人御风而行，十分玄妙。</Desc>
+		<Rate>100</Rate>
+		<Beauty>100</Beauty>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Item Lable="Trousers">
+			<NotFengshuiItem>1</NotFengshuiItem>
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<ModelID>8</ModelID>
+				<ToolModifier>Gong_Nihilism_Zero</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item"  Name="Nihilism_Sword" Parent="Item_WeaponSword">
+		<ThingName>烬灭归墟剑</ThingName>
+		<TexPath>object\Nihilism_Sword.png</TexPath>
+		<Desc>此剑乃昔日虚无古神尊分身之一的佩剑，威力绝伦。</Desc>
+		<Rate>100</Rate>
+		<Beauty>100</Beauty>
+		<PhysicalLables>
+			<li>Item_MiBao_Nihilism</li>
+		</PhysicalLables>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<IllustratedHandLabel>Dele</IllustratedHandLabel>
+		<Item>
+			<NotFengshuiItem>1</NotFengshuiItem>
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<Damage>50000</Damage>
+				<AttackSpeed>50000</AttackSpeed>
+				<AttackRange>20</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.1"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.1"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="500000000"/>
+				</AtkDamage>
+				<ToolModifier>Gong_Nihilism_Zero</ToolModifier>
+				<ModPath>Mod/Weapon/Nihilism_Sword.FBX</ModPath>
+			</Equip>
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Nihilism_ClothesG" Parent="Item_SP_Clothes1">
+		<ThingName>烬灭归墟袍</ThingName>
+		<TexPath>res/Sprs/object/object_huafushangyi01</TexPath>
+		<Desc>凝聚纯阳之力的法衣，穿着可提高灵气回复能力。</Desc>
+		<Rate>100</Rate>
+		<Beauty>100</Beauty>
+		<Item Lable="Clothes">
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>6</ModelID>
+				<ToolModifier>Item_Nihilism_Stone</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Nihilism_TrousersG" Parent="Item_SP_Trousers1">
+		<ThingName>烬灭归墟下裳</ThingName>
+		<TexPath>res/Sprs/object/object_huafukuzi01</TexPath>
+		<Desc>凝聚纯阳之力的法衣，穿着可提高灵气回复能力，并可使人御风而行，十分玄妙。</Desc>
+		<Rate>100</Rate>
+		<Beauty>100</Beauty>
+		<Item Lable="Trousers">
+			<Equip>
+				<NeedSex>Female</NeedSex>
+				<ModelID>6</ModelID>
+				<ToolModifier>Item_Nihilism_Stone</ToolModifier>
+			</Equip> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_Other_Nihilism">
+		<ThingName>烬灭归墟本源</ThingName>
+		<Rate>100</Rate>
+		<ElementKind>None</ElementKind>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<Item>
+			<NotRandom>1</NotRandom>
+			<PhysicalLables>
+				<li>Hard2</li>
+			</PhysicalLables>
+			<BeMaterial>
+				<NamePrefix></NamePrefix>
+				<RateWhenBeMain>100</RateWhenBeMain>
+			</BeMaterial>
+		</Item>
+	</ThingDef>
+
+</List></ThingDefs>

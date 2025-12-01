@@ -1,0 +1,798 @@
+<BPSuperPartDefs><List>
+	<Def Name="SuperPart_God_1"><!--测试秘体-->
+		<Prefix>煌龙</Prefix>
+		<Suffix>爪·左</Suffix>
+		<Desc>上古五爪金龙的独门秘技，早已失传多年。传闻此法需以纯阳之火炼化五行之力，经天劫洗礼方可大成。有撕天裂地之威，昔日一五爪金龙凭此绝技横行天下。</Desc>
+		<DefaultBody>YGAnimal_GodBody</DefaultBody>
+		<EquptAdvise>Effect</EquptAdvise>
+		<AtkAni>TXlianhuanzhang</AtkAni>
+		<DefAni>TXshoubufangyu</DefAni>
+		<AtkEffect>Effect/gsq/Prefab/tixiu/fx_zhao01</AtkEffect>
+		<DefEffect>Effect/gsq/Prefab/tixiu/fx_FYshou01</DefEffect>
+		<Parts>
+			
+			<li Name="LeftScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_ZhuLongYuanJing" Levels="0,1,2,4"/>
+					<li Name="QuenchingLabel_Lv4_B01_JiuYangZhenHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftShoulder">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_JiaoLongYuanJing" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A01_JieMieJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftHumerus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_ZhuLongYuanJing" Levels="0,1,2,4"/>
+					<li Name="QuenchingLabel_Lv4_B01_JiuYangZhenHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftPostbrachium">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_JiaoLongYuanJing" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A01_JieMieJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftRadiusAndUlna">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_ZhuLongYuanJing" Levels="0,1,2,4"/>
+					<li Name="QuenchingLabel_Lv4_B01_JiuYangZhenHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftForearm">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_JiaoLongYuanJing" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A01_JieMieJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftMetacarpal">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,1,1,1"/>
+					<li Name="QuenchingLabel_Lv4_B01_JiuYangZhenHua" Levels="0,0,1,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftHand">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_JiaoLongYuanJing" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A01_JieMieJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftThumb">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXTu" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftForeFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXHuo" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftMiddleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXShui" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftRingFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXMu" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftLittleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXJin" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+		</Parts>
+		
+		<Levels>
+			<li>
+				<Title>第一重：龙鳞</Title>
+				<Desc>皮肤上生出龙鳞，提高秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="200"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第二重：五行</Title>
+				<Desc>炼化五行之力，提升法宝镇压能力</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="CatchFabao" AddV="0.01"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第三重：炼狱</Title>
+				<Desc>以纯阳之火炼化，提升秘体威力</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="200"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第四重：天劫</Title>
+				<Desc>以天劫之力洗礼，五行相合，变化万千，全面提升秘体攻击性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="1000"/>
+					<li Name="AtkRate" AddV="0.1"/>
+					<li Name="ArmorPenetration" BAddV="0.01"/>
+					<li Name="CatchFabao" AddV="0.01"/>
+				</SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>	
+	
+	<Def Name="SuperPart_God_2"><!--测试秘体-->
+		<Prefix>煌龙</Prefix>
+		<Suffix>爪·右</Suffix>
+		<Desc>上古五爪金龙的独门秘技，早已失传多年。传闻此法需以纯阳之火炼化五行之力，经天劫洗礼方可大成。有撕天裂地之威，昔日一五爪金龙凭此绝技横行天下。</Desc>
+		<DefaultBody>YGAnimal_GodBody</DefaultBody>
+		<EquptAdvise>Effect</EquptAdvise>
+		<AtkAni>TXlianhuanzhang</AtkAni>
+		<DefAni>TXshoubufangyu</DefAni>
+		<AtkEffect>Effect/gsq/Prefab/tixiu/fx_zhao01</AtkEffect>
+		<DefEffect>Effect/gsq/Prefab/tixiu/fx_FYshou01</DefEffect>
+		<Parts>
+			
+			<li Name="RightScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_ZhuLongYuanJing" Levels="0,1,2,4"/>
+					<li Name="QuenchingLabel_Lv4_B01_JiuYangZhenHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightShoulder">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_JiaoLongYuanJing" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A01_JieMieJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightHumerus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_ZhuLongYuanJing" Levels="0,1,2,4"/>
+					<li Name="QuenchingLabel_Lv4_B01_JiuYangZhenHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightPostbrachium">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_JiaoLongYuanJing" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A01_JieMieJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightRadiusAndUlna">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_ZhuLongYuanJing" Levels="0,1,2,4"/>
+					<li Name="QuenchingLabel_Lv4_B01_JiuYangZhenHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightForearm">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_JiaoLongYuanJing" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A01_JieMieJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightMetacarpal">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,1,1,1"/>
+					<li Name="QuenchingLabel_Lv4_B01_JiuYangZhenHua" Levels="0,0,1,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightHand">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_JiaoLongYuanJing" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A01_JieMieJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="RightThumb">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXTu" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="RightForeFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXHuo" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="RightMiddleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXShui" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="RightRingFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXMu" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="RightLittleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_EXJin" Levels="1,2,3,4"/>
+					<li Name="QuenchingLabel_Lv4_A03_TaiXuJingHua" Levels="0,0,0,1"/>
+				</Labels>
+			</li>	
+		</Parts>
+		
+		<Levels>
+			<li>
+				<Title>第一重：龙鳞</Title>
+				<Desc>皮肤上生出龙鳞，提高秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="200"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第二重：五行</Title>
+				<Desc>炼化五行之力，提升法宝镇压能力</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="CatchFabao" AddV="0.01"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第三重：炼狱</Title>
+				<Desc>以纯阳之火炼化，提升秘体威力</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="200"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第四重：天劫</Title>
+				<Desc>以天劫之力洗礼，五行相合，变化万千，全面提升秘体攻击性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="1000"/>
+					<li Name="AtkRate" AddV="0.1"/>
+					<li Name="ArmorPenetration" BAddV="0.01"/>
+					<li Name="CatchFabao" AddV="0.01"/>
+				</SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>	
+
+	<Def Name="SuperPart_SuperHuman_1"><!--测试秘体-->
+		<Prefix>虚无</Prefix>
+		<Suffix>古神体</Suffix>
+		<Desc>不垢不净，不生不灭，肉体成圣，万劫不磨</Desc>
+		<EquptAdvise>Defense</EquptAdvise>
+		<AtkAni>TXshangjiquan</AtkAni>
+		<DefAni>TXshenqufangyu</DefAni>
+		<AtkEffect>Effect/gsq/Prefab/tixiu/fx_Rupgouquan01</AtkEffect>
+		<DefEffect>Effect/gsq/Prefab/tixiu/fx_FYpimao01</DefEffect>
+		<Parts>	
+			<li Name="LeftPostbrachium">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>		
+			<li Name="LeftForearm">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>			
+			<li Name="RightPostbrachium">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightForearm">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftThigh">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftCrus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightThigh">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightCrus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Loin">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftHand">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightHand">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftShoulder">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightShoulder">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Dorsum">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Belly">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftFoot">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightFoot">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Chest">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="HeadFlesh">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Hips">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+		</Parts>
+		
+		<Levels>
+			<li>
+				<Title>第一重</Title>
+				<Desc>少量提高防御能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Flesh_LV1</Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="630"/>
+					<li Name="DefRate" AddV="0.6"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第二重</Title>
+				<Desc>中量提高防御能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Flesh_LV2</Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="2500"/>
+					<li Name="DefRate" AddV="1.3"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第三重</Title>
+				<Desc>大量提高防御能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Flesh_LV3</Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="20000"/>
+					<li Name="DefRate" AddV="2.5"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第四重</Title>
+				<Desc>巨量提高防御能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Flesh_LV4</Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="320000"/>
+					<li Name="DefRate" AddV="5"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第五重</Title>
+				<Desc>海量提高防御能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Flesh_LV5</Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="10240000"/>
+					<li Name="DefRate" AddV="10"/>
+				</SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>	
+	
+	<Def Name="SuperPart_SuperHuman_2"><!--测试秘体-->
+		<Prefix>虚无</Prefix>
+		<Suffix>古神骨</Suffix>
+		<Desc>坚似金刚，状若琉璃，翻山蹈海，力大无穷</Desc>
+		<EquptAdvise>Attack</EquptAdvise>
+		<AtkAni>TXshangjiquan</AtkAni>
+		<DefAni>TXshenqufangyu</DefAni>
+		<AtkEffect>Effect/gsq/Prefab/tixiu/fx_Rupgouquan01</AtkEffect>
+		<DefEffect>Effect/gsq/Prefab/tixiu/fx_FYpimao01</DefEffect>
+		<Parts>
+			<li Name="LeftHumerus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftRadiusAndUlna">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightHumerus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>	
+			<li Name="RightRadiusAndUlna">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>	
+			<li Name="LeftThighbone">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftTibia">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightThighbone">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightTibia">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Pelvis">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Spine">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Spine" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Skull">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftMetacarpal">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightMetacarpal">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftRibs1">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightRibs1">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftMetatarsus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightMetatarsus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftThumb">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftForeFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftMiddleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftRingFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftLittleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightThumb">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightForeFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightMiddleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightRingFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightLittleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+		</Parts>
+		
+		<Levels>
+			<li>
+				<Title>第一重</Title>
+				<Desc>少量提高进攻能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Bone_LV1</Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="630"/>
+					<li Name="AtkRate" AddV="0.6"/>
+					<li Name="ArmorPenetration" AddV="0.6"/>
+					<li Name="CatchFabao" AddV="0.6"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第二重</Title>
+				<Desc>中量提高进攻能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Bone_LV2</Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="2500"/>
+					<li Name="AtkRate" AddV="1.3"/>
+					<li Name="ArmorPenetration" AddV="1.3"/>
+					<li Name="CatchFabao" AddV="1.3"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第三重</Title>
+				<Desc>大量提高进攻能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Bone_LV3</Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="20000"/>
+					<li Name="AtkRate" AddV="2.5"/>
+					<li Name="ArmorPenetration" AddV="2.5"/>
+					<li Name="CatchFabao" AddV="2.5"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第四重</Title>
+				<Desc>巨量提高进攻能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Bone_LV4</Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="320000"/>
+					<li Name="AtkRate" AddV="5"/>
+					<li Name="ArmorPenetration" AddV="5"/>
+					<li Name="CatchFabao" AddV="5"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第五重</Title>
+				<Desc>海量提高进攻能力</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Bone_LV5</Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="10240000"/>
+					<li Name="AtkRate" AddV="10"/>
+					<li Name="ArmorPenetration" AddV="10"/>
+					<li Name="CatchFabao" AddV="10"/>
+				</SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>	
+
+	<Def Name="SuperPart_SuperHuman_3"><!--测试秘体-->
+		<Prefix>虚无</Prefix>
+		<Suffix>吐纳法</Suffix>
+		<Desc>五行归一，混沌无极，炁成大海，生生不息</Desc>
+		<EquptAdvise>Effect</EquptAdvise>
+		<AtkAni></AtkAni>
+		<DefAni></DefAni>
+		<AtkEffect></AtkEffect>
+		<DefEffect></DefEffect>
+		<Parts>
+			<li Name="Brain">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Brain" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftEye">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Eye" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightEye">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Eye" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="LeftEar">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Ear" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="RightEar">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Ear" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Nose">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Nose" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Mouth">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Mouth" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Throat">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Throat" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Heart">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Heart" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Liver">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Liver" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Spleen">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Spleen" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Lung">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Lung" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Kidney">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Kidney" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Stomach">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Stomach" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+			<li Name="Intestines">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Intestines" Levels="1,1,1,1,1"/>
+				</Labels>
+			</li>
+		</Parts>
+		
+		<Levels>
+			<li>
+				<Title>第一重</Title>
+				<Desc>少量提高五行抵抗与真炁回复</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Organ_LV1</Modifier>
+				<SuperPartProperties>
+					<li Name="ResistanceJin" AddV="0.6"/>
+					<li Name="ResistanceMu" AddV="0.6"/>
+					<li Name="ResistanceShui" AddV="0.6"/>
+					<li Name="ResistanceHuo" AddV="0.6"/>
+					<li Name="ResistanceTu" AddV="0.6"/>
+					<li Name="RecoverQi" AddV="63"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第二重</Title>
+				<Desc>中量提高五行抵抗与真炁回复</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Organ_LV2</Modifier>
+				<SuperPartProperties>
+					<li Name="ResistanceJin" AddV="1.3"/>
+					<li Name="ResistanceMu" AddV="1.3"/>
+					<li Name="ResistanceShui" AddV="1.3"/>
+					<li Name="ResistanceHuo" AddV="1.3"/>
+					<li Name="ResistanceTu" AddV="1.3"/>
+					<li Name="RecoverQi" AddV="2500"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第三重</Title>
+				<Desc>大量提高五行抵抗与真炁回复</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Organ_LV3</Modifier>
+				<SuperPartProperties>
+					<li Name="ResistanceJin" AddV="2.5"/>
+					<li Name="ResistanceMu" AddV="2.5"/>
+					<li Name="ResistanceShui" AddV="2.5"/>
+					<li Name="ResistanceHuo" AddV="2.5"/>
+					<li Name="ResistanceTu" AddV="2.5"/>
+					<li Name="RecoverQi" AddV="20000"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第四重</Title>
+				<Desc>巨量提高五行抵抗与真炁回复</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Organ_LV4</Modifier>
+				<SuperPartProperties>
+					<li Name="ResistanceJin" AddV="5"/>
+					<li Name="ResistanceMu" AddV="5"/>
+					<li Name="ResistanceShui" AddV="5"/>
+					<li Name="ResistanceHuo" AddV="5"/>
+					<li Name="ResistanceTu" AddV="5"/>
+					<li Name="RecoverQi" AddV="320000"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第五重</Title>
+				<Desc>海量提高五行抵抗与真炁回复</Desc>
+				<Modifier>Modifier_SuperPart_SuperHuman_Organ_LV5</Modifier>
+				<SuperPartProperties>
+					<li Name="ResistanceJin" AddV="10"/>
+					<li Name="ResistanceMu" AddV="10"/>
+					<li Name="ResistanceShui" AddV="10"/>
+					<li Name="ResistanceHuo" AddV="10"/>
+					<li Name="ResistanceTu" AddV="10"/>
+					<li Name="RecoverQi" AddV="10240000"/>
+				</SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>	
+	
+
+</List></BPSuperPartDefs>

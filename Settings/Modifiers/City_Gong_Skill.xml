@@ -1,0 +1,734 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="Gong_Nihilism_None" Type="Normal">
+		<DisplayName>烬灭归墟诀</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<li Name="DouFa" LevelOver="50000000"/><!-- 斗法 -->
+				<li Name="DanQi" LevelOver="50000000"/><!-- 丹器 -->
+				<li Name="Fabao" LevelOver="50000000"/><!-- 法宝 -->
+				<li Name="FightSkill" LevelOver="50000000"/><!-- 术法 -->
+				<li Name="Barrier" LevelOver="50000000"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="50000000"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="50000000"/><!-- 气感 -->
+				<li Name="SocialContact" LevelOver="50000000"/><!-- 社交 -->
+				<li Name="Medicine" LevelOver="50000000"/><!-- 岐黄 -->
+				<li Name="Cooking" LevelOver="50000000"/><!-- 烹饪 -->
+				<li Name="Building" LevelOver="50000000"/><!-- 建筑 -->
+				<li Name="Farming" LevelOver="50000000"/><!-- 农事 -->
+				<li Name="Mining" LevelOver="50000000"/><!-- 采掘 -->
+				<li Name="Art" LevelOver="50000000"/><!-- 巧匠 -->
+				<li Name="Manual" LevelOver="50000000"/><!-- 制造 -->
+				<li Name="Zhen" LevelOver="50000000"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!--属性相关-->
+				<li Name="MaxAge" AddV="50000000"/><!--寿元-->
+				<li Name="MaxHp" AddV="50000000"/>
+				<li Name="BaseEmotionAddV" AddV="50000000"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddV="50000000"/><!--学习速度-->
+				<li Name="VisionRadius" AddV="50000000"/><!--感知范围-->
+				<li Name="MoveSpeed" AddV="50000000"/><!--移动速度-->
+				<li Name="RecoveryPower" AddV="50000000"/><!--自然恢复力-->
+				<li Name="PainTolerance" AddV="50000000"/><!--疼痛极限-->
+				<li Name="NightmareHappenPercent" AddV="-50000000"/><!--噩梦发生几率-->
+				<li Name="NiceDreamHappenPercent" AddV="50000000"/><!--美梦发生几率-->
+				<li Name="FatigueConsumeConstant" AddV="-50000000"/><!--精力消耗速度加成-->
+				<li Name="FatigueRecoveryConstant" AddV="50000000"/><!--精力补充加成-->
+				<li Name="NutritionConsumeConstant" AddV="-50000000"/><!--食物消耗速度加成-->
+				<li Name="NutritionRecoveryConstant" AddV="50000000"/><!--食物补充加成-->
+				<li Name="WaterConsumeConstant" AddV="-50000000"/><!--饮水消耗速度加成-->
+				<li Name="WaterRecoveryConstant" AddV="50000000"/><!--饮水补充加成-->
+				<li Name="HappyConsumeConstant" AddV="-50000000"/><!--娱乐消耗速度加成-->
+				<li Name="HappyRecoveryConstant" AddV="50000000"/><!--娱乐补充加成-->
+				<li Name="PracticeFoodConsumeConstant" AddV="-50000000"/><!--精元消耗速度加成-->
+				<li Name="PracticeFoodRecoveryConstant" AddV="50000000"/><!--精元补充加成-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="50000000"/><!--内门伤自然恢复力-->
+				<li Name="ComfyTMin" AddV="-50000000"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="50000000"/><!--最高舒适温度-->
+				<li Name="ToleranceTMin" AddV="-50000000"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="50000000"/><!--最高极限温度-->
+				<!--工作相关-->
+				<li Name="GlobalEfficiency" AddV="50000000"/><!--全局工作速度-->
+				<li Name="ButcherYieldEfficiency" AddV="50000000"/><!--屠宰技巧，皮毛肉类的产量比率-->
+				<li Name="PlantHarvestYieldEfficiency" AddV="50000000"/><!--收获技巧，农作物的产量比率。-->
+				<li Name="MiningYieldEfficiency" AddV="50000000"/><!--采掘技巧，金属的产量比率。注意只有在挖矿时才有，挖岩石时不生效。-->                                
+				<li Name="MadeQualityAddValue" AddV="50000000"/><!--制作品质加值，成品完成时的品质加值。这个加值在执行任何产物有品质值的制作任务时都会生效，例如打铁，做衣服，当然也包括做艺术品本身。-->
+				<li Name="ManufactureRealQualityPercentMin" AddV="50000000"/><!--制作品质，制作产物随机范围-->
+				<li Name="ManufactureRealQualityPercentMax" AddV="50000000"/>
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="-50000000"/><!--天谴加值-->
+				<li Name="PotentialOfBasepracticeAddValue" AddV="50000000"/><!--潜力加值，影响筑基速度。-->
+				<li Name="BasepracticeSpeedCoefficient" AddV="-50000000"/><!--筑基速度加成-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-50000000"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="50000000"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="50000000"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddV="50000000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="LingAbsorbSpeed" AddV="50000000"/><!--灵气吸收速度加成-->
+				<li Name="NpcLingMaxValue" AddV="50000000"/><!--灵气值-->
+				<li Name="FabaoMake_SpeedAddV" AddV="50000000"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_SuccessRateAddV" AddV="50000000"/><!--法宝炼制成功率加值-->
+				<li Name="FabaoMake_LingInheritRateAddV" AddV="50000000"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+				<li Name="FabaoMake_QualityAddV" AddV="50000000"/><!--法宝炼制品质加值，成品品质的加值。-->
+				<li Name="FabaoMake_TwelveRateChance" AddV="50000000"/><!--神器炼成基础几率-->
+				<li Name="DanMake_SpeedAddV" AddV="50000000"/><!--丹药炼制速度-->
+				<li Name="DanMake_SuccessRate" AddV="50000000"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+				<li Name="DanMake_Yield" AddV="50000000"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+				<li Name="PracticeRateAddPFromDan" AddV="50000000"/><!--瓶颈突破概率加成系数-->
+				<li Name="WorldMapFlySpeedAddP" AddV="50000000"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceNeckTimeCostCoefficient" AddV="50000000"/><!--历练型瓶颈时间放大系数，-->
+				<li Name="NeckCountdownAddV" AddV="50000000"/><!--瓶颈倒计时推迟时间。秒-->
+				<li Name="AbilityLvAddV" AddV="50000000"/><!--道行加值-->
+				<li Name="ExperienceFindSpeedAddV" AddV="50000000"/><!--历练探索速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="50000000"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="50000000"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="50000000"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="50000000"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddV="50000000"/><!--法宝灵气恢复速度加成-->
+				<li Name="NpcFight_FabaoCoolDownAddP" AddV="-50000000"/><!--法宝攻击间隔加成-->
+				<li Name="NpcFight_FabaoMaxLingAddP" AddV="50000000"/><!--法宝灵气最大值加成-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="50000000"/><!--法宝击退距离加成-->
+				<li Name="NpcFight_FabaoFlySpeedAddP" AddV="50000000"/><!--法宝飞行速度加成-->
+				<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="50000000"/><!--法宝转向速度加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="50000000"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="50000000"/><!--法宝拖尾长度加成-->
+				<li Name="NpcFight_SpellLingCostAddP" AddV="-50000000"/><!--术法灵气消耗加成-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddV="-50000000"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="50000000"/><!--术法伤害加成-->
+				<li Name="NpcFight_SpellCoolDownAddP" AddV="-50000000"/><!--术法冷却时间加成-->
+				<li Name="NpcFight_ShieldConversionRate" AddV="50000000"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="50000000"/><!--护盾强度加成-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="50000000"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="50000000"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="50000000"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="50000000"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="50000000"/><!--护盾土属性伤害抗性-->
+			</Properties>
+			<SpecialFlags>
+			<li>FLAG_GODMODE</li>
+			</SpecialFlags>
+	</Modifier>
+
+	<Modifier Name="Gong_8_Jin" Type="Normal">
+		<DisplayName>北斗洞心劫法</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="WorldMapFlySpeedAddP" AddV="1"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceFindSpeedAddV" AddV="1"/><!--历练探索速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="1"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="1"/><!--法宝击退距离加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="2"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="-2"/><!--护盾火属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_9_Mu" Type="Normal">
+		<DisplayName>长生六道轮回经</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="0.5"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddV="0.5"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="LingAbsorbSpeed" AddV="0.5"/><!--灵气吸收速度加成-->
+				<li Name="ExperienceFindSpeedAddV" AddV="0.5"/><!--历练探索速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="1"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddV="1"/><!--法宝灵气恢复速度加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="-2"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="2"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_1_Shui" Type="Normal">
+		<DisplayName>太和十六洞天</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="InspirationCoefficient" AddV="1"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="NpcLingMaxValue" AddV="10"/><!--灵气值-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoMaxLingAddP" AddV="1"/><!--法宝灵气最大值加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="0.5"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_SpellLingCostAddP" AddV="-0.5"/><!--术法灵气消耗加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="2"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="-2"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_10_Huo" Type="Normal">
+		<DisplayName>三阳三昧丙丁炼火诀</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="FabaoMake_SpeedAddV" AddV="0.5"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_QualityAddV" AddV="0.5"/><!--法宝炼制品质加值，成品品质的加值。-->
+				<li Name="DanMake_SpeedAddV" AddV="0.5"/><!--丹药炼制速度-->
+				<li Name="DanMake_SuccessRate" AddV="0.5"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddV="-1"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="1"/><!--术法伤害加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="2"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="-2"/><!--护盾水属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_11_Tu" Type="Normal">
+		<DisplayName>葵花炼神大法</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="2"/><!--心境稳定程度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="0.5"/><!--法宝击退距离加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="0.5"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="1"/><!--护盾强度加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="-2"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="2"/><!--护盾水属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_3_Jin" Type="Normal">
+		<DisplayName>七杀剑诀</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="1"/><!--天谴加值-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="WorldMapFlySpeedAddP" AddV="1.5"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceFindSpeedAddV" AddV="1.5"/><!--历练探索速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="0.5"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="0.5"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoCoolDownAddP" AddV="-0.5"/><!--法宝攻击间隔加成-->
+				<li Name="NpcFight_FabaoFlySpeedAddP" AddV="0.5"/><!--法宝飞行速度加成-->
+				<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="0.5"/><!--法宝转向速度加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="2"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="-2"/><!--护盾火属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_2_Mu" Type="Normal">
+		<DisplayName>己寅九冲多宝真解</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="FabaoMake_SpeedAddV" AddV="1"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_SuccessRateAddV" AddV="1"/><!--法宝炼制成功率加值-->
+				<li Name="FabaoMake_LingInheritRateAddV" AddV="1"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+				<li Name="FabaoMake_QualityAddV" AddV="1"/><!--法宝炼制品质加值，成品品质的加值。-->
+				<li Name="FabaoMake_TwelveRateChance" AddV="1"/><!--神器炼成基础几率-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="0.5"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddV="0.5"/><!--法宝灵气恢复速度加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="-2"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="2"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_7_Huo" Type="Normal">
+		<DisplayName>太上忘情道</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="0.5"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="0.5"/><!--心境稳定程度-->
+				<li Name="PracticeRateAddPFromDan" AddV="0.5"/><!--瓶颈突破概率加成系数-->
+				<li Name="ExperienceFindSpeedAddV" AddV="0.5"/><!--历练探索速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddV="-1"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellCoolDownAddP" AddV="-1"/><!--术法冷却时间加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="2"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="-2"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_6_Huo" Type="Normal">
+		<DisplayName>九转金丹直指</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="FabaoMake_SpeedAddV" AddV="1"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_SuccessRateAddV" AddV="1"/><!--法宝炼制成功率加值-->
+				<li Name="DanMake_SpeedAddV" AddV="1"/><!--丹药炼制速度-->
+				<li Name="DanMake_SuccessRate" AddV="1"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+				<li Name="DanMake_Yield" AddV="1"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_SpellPowerAddP" AddV="1"/><!--术法伤害加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="2"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="-2"/><!--护盾水属性伤害抗性-->
+			</Properties>
+	</Modifier>
+	
+	<Modifier Name="Gong_5_Tu" Type="Normal">
+		<DisplayName>偷天诀</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="1" /><!--寿元-->
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="1"/><!--天谴加值-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="1"/><!--法宝击退距离加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="1"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_ShieldConversionRate" AddV="1"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="1"/><!--护盾强度加成-->
+				<!-- 抗性 -->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="-2"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="2"/><!--护盾水属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_4_None" Type="Normal">
+		<DisplayName>玉清仙法</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="1" /><!--寿元-->
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="-0.1"/><!--天谴加值-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="0.1"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="0.1"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddV="0.1"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="LingAbsorbSpeed" AddV="0.1"/><!--灵气吸收速度加成-->
+				<li Name="NpcLingMaxValue" AddV="0.1"/><!--灵气值-->
+				<li Name="FabaoMake_SpeedAddV" AddV="0.1"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_SuccessRateAddV" AddV="0.1"/><!--法宝炼制成功率加值-->
+				<li Name="FabaoMake_LingInheritRateAddV" AddV="0.1"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+				<li Name="FabaoMake_QualityAddV" AddV="0.1"/><!--法宝炼制品质加值，成品品质的加值。-->
+				<li Name="FabaoMake_TwelveRateChance" AddV="0.1"/><!--神器炼成基础几率-->
+				<li Name="DanMake_SpeedAddV" AddV="0.1"/><!--丹药炼制速度-->
+				<li Name="DanMake_SuccessRate" AddV="0.1"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+				<li Name="DanMake_Yield" AddV="0.1"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+				<li Name="PracticeRateAddPFromDan" AddV="0.1"/><!--瓶颈突破概率加成系数-->
+				<li Name="WorldMapFlySpeedAddP" AddV="0.1"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceNeckTimeCostCoefficient" AddV="0.1"/><!--历练型瓶颈时间放大系数，-->
+				<li Name="NeckCountdownAddV" AddV="0.1"/><!--瓶颈倒计时推迟时间。秒-->
+				<li Name="AbilityLvAddV" AddV="0.1"/><!--道行加值-->
+				<li Name="ExperienceFindSpeedAddV" AddV="0.1"/><!--历练探索速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="0.1"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="0.1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="0.1"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="0.1"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddV="0.1"/><!--法宝灵气恢复速度加成-->
+				<li Name="NpcFight_FabaoCoolDownAddP" AddV="-0.1"/><!--法宝攻击间隔加成-->
+				<li Name="NpcFight_FabaoMaxLingAddP" AddV="0.1"/><!--法宝灵气最大值加成-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="0.1"/><!--法宝击退距离加成-->
+				<li Name="NpcFight_FabaoFlySpeedAddP" AddV="0.1"/><!--法宝飞行速度加成-->
+				<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="0.1"/><!--法宝转向速度加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="0.1"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="0.1"/><!--法宝拖尾长度加成-->
+				<li Name="NpcFight_SpellLingCostAddP" AddV="-0.1"/><!--术法灵气消耗加成-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddV="-0.1"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="0.1"/><!--术法伤害加成-->
+				<li Name="NpcFight_SpellCoolDownAddP" AddV="-0.1"/><!--术法冷却时间加成-->
+				<li Name="NpcFight_ShieldConversionRate" AddV="0.1"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.1"/><!--护盾强度加成-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.1"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.1"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.1"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.1"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.1"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_12_None" Type="Normal">
+		<DisplayName>太元五符云箓</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="PotentialOfBasepracticeAddValue" AddV="10"/><!--潜力加值，影响筑基速度。-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="1"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="1"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddV="1"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="1"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="1"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="1"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="1"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="1"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_13_None" Type="Normal">
+		<DisplayName>玄天真武两仪妙道</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="-1"/><!--天谴加值-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="InspirationCoefficient" AddV="1"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="WorldMapFlySpeedAddP" AddV="1"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceNeckTimeCostCoefficient" AddV="1"/><!--历练型瓶颈时间放大系数，-->
+				<li Name="NeckCountdownAddV" AddV="1"/><!--瓶颈倒计时推迟时间。秒-->
+				<li Name="AbilityLvAddV" AddV="1"/><!--道行加值-->
+				<li Name="ExperienceFindSpeedAddV" AddV="1"/><!--历练探索速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="1"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="1"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="1"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="1"/><!--法宝威力加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="1"/><!--术法伤害加成-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="1"/><!--护盾强度加成-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="1"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="1"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="1"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="1"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="1"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+	
+	<Modifier Name="Body_Gong_1" Type="Normal">
+		<DisplayName>太古形意六合真体</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="BodyPractice_SuperPartAddp_AtkPower" AddV="1"/>
+				<li Name="BodyPractice_SuperPartAddp_DefPower" AddV="1"/>
+				<li Name="BodyPratice_RecoverZhenQi" AddV="1"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+	
+	<Modifier Name="Body_Gong_2" Type="Normal">
+		<DisplayName>蛮极金身</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="BodyPractice_SuperPartAddp_DefPower" AddV="1"/>
+				<li Name="BodyPractice_SuperPartAddp_DefRate" AddV="1"/>
+				<li Name="BodyPratice_RecoverZhenQi" AddV="1"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+	
+	<Modifier Name="Body_Gong_3" Type="Normal">
+		<DisplayName>妖祖圣体</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="BodyPratice_SuperPartCostAddP" AddV="-1"/>
+				<li Name="BodyPractice_SuperPartAddp_AtkPower" AddV="1"/>
+				<li Name="BodyPractice_SuperPartAddp_AtkRate" AddV="1"/>
+				<li Name="BodyPractice_SuperPartAddp_DefPower" AddV="1"/>
+				<li Name="BodyPractice_SuperPartAddp_DefRate" AddV="1"/>
+				<li Name="BodyPratice_BodyStrong" AddV="1"/>
+				<li Name="BodyPratice_RecoverZhenQi" AddV="1"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Body_Gong_5" Type="Normal">
+		<DisplayName>败灭邪体</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="BodyPractice_SuperPartAddp_AtkRate" AddV="1"/>
+				<li Name="BodyPractice_SuperPartAddp_DefRate" AddV="1"/>
+				<li Name="BodyPratice_BodyRecover" AddV="1"/>
+				<li Name="BodyPratice_RecoverZhenQi" AddV="1"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+	
+	<Modifier Name="God_Gong_1" Type="Normal">
+		<DisplayName>九天应元雷声普化玉书</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="NpcFight_FabaoPowerAddP" AddV="1"/><!--法宝威力加成-->
+				<li Name="GodPractice_GodPowerAddV" AddV="-1"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+	
+	<Modifier Name="God_Gong_2" Type="Normal">
+		<DisplayName>诸天八部成就法</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="NpcFight_SpellPowerAddP" AddV="1"/><!--术法伤害加成-->
+				<li Name="GodPractice_GodPowerAddV" AddV="-1"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+	
+	<Modifier Name="God_Gong_3" Type="Normal">
+		<DisplayName>幽冥十方太乙救苦经</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="NpcFight_ShieldConversionRate" AddV="1"/><!--护盾强度加值-->
+				<li Name="GodPractice_GodPowerAddV" AddV="-1"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Other" Type="Normal">
+		<DisplayName>野法</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="0.1"/><!--寿元-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Orgin" Type="Normal">
+		<DisplayName>天地奥秘</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="10"/><!--寿元-->
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="-10"/><!--天谴加值-->
+				<li Name="PotentialOfBasepracticeAddValue" AddV="10"/><!--潜力加值，影响筑基速度。-->
+				<li Name="MindStateBaseValue" AddV="10"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="10"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddV="10"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="LingAbsorbSpeed" AddV="10"/><!--灵气吸收速度加成-->
+				<li Name="NpcLingMaxValue" AddV="10"/><!--灵气值-->
+				<li Name="FabaoMake_SpeedAddV" AddV="10"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_SuccessRateAddV" AddV="10"/><!--法宝炼制成功率加值-->
+				<li Name="FabaoMake_LingInheritRateAddV" AddV="10"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+				<li Name="FabaoMake_QualityAddV" AddV="10"/><!--法宝炼制品质加值，成品品质的加值。-->
+				<li Name="FabaoMake_TwelveRateChance" AddV="10"/><!--神器炼成基础几率-->
+				<li Name="DanMake_SpeedAddV" AddV="10"/><!--丹药炼制速度-->
+				<li Name="DanMake_SuccessRate" AddV="10"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+				<li Name="DanMake_Yield" AddV="10"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+				<li Name="PracticeRateAddPFromDan" AddV="10"/><!--瓶颈突破概率加成系数-->
+				<li Name="WorldMapFlySpeedAddP" AddV="10"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceNeckTimeCostCoefficient" AddV="10"/><!--历练型瓶颈时间放大系数，-->
+				<li Name="NeckCountdownAddV" AddV="10"/><!--瓶颈倒计时推迟时间。秒-->
+				<li Name="ExperienceFindSpeedAddV" AddV="10"/><!--历练探索速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="10"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="10"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="10"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="10"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddV="10"/><!--法宝灵气恢复速度加成-->
+				<li Name="NpcFight_FabaoCoolDownAddP" AddV="-10"/><!--法宝攻击间隔加成-->
+				<li Name="NpcFight_FabaoMaxLingAddP" AddV="10"/><!--法宝灵气最大值加成-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="10"/><!--法宝击退距离加成-->
+				<li Name="NpcFight_FabaoFlySpeedAddP" AddV="10"/><!--法宝飞行速度加成-->
+				<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="10"/><!--法宝转向速度加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="10"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="10"/><!--法宝拖尾长度加成-->
+				<li Name="NpcFight_SpellLingCostAddP" AddV="-10"/><!--术法灵气消耗加成-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddV="-10"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="10"/><!--术法伤害加成-->
+				<li Name="NpcFight_SpellCoolDownAddP" AddV="-10"/><!--术法冷却时间加成-->
+				<li Name="NpcFight_ShieldConversionRate" AddV="10"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="10"/><!--护盾强度加成-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="10"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="10"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="10"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="10"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="10"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Nihilism_None1" Type="Normal">
+		<DisplayName>万灵魔傀录</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="10"/><!--寿元-->
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="100"/><!--天谴加值-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-100"/><!--修炼速度加成-->
+				<li Name="LingAbsorbSpeed" AddV="10"/><!--灵气吸收速度加成-->
+				<li Name="NpcLingMaxValue" AddV="100"/><!--灵气值-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="10"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="10"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="10"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="10"/><!--法宝威力加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="10"/><!--术法伤害加成-->
+				<li Name="NpcFight_ShieldConversionRate" AddV="10"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="10"/><!--护盾强度加成-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="10"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="10"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="10"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="10"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="10"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Nihilism201_None1" Type="Normal">
+		<DisplayName>逍遥游</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="10"/><!--寿元-->
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="-10"/><!--天谴加值-->
+				<li Name="PotentialOfBasepracticeAddValue" AddV="10"/><!--潜力加值，影响筑基速度。-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="10"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="10"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddV="10"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_BaseDodgeChance" AddV="10"/><!--战斗闪避-->
+				<li Name="NpcFight_ShieldConversionRate" AddV="10"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="10"/><!--护盾强度加成-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="10"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="10"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="10"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="10"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="10"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Nihilism201_None2" Type="Normal">
+		<DisplayName>独孤剑诀</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="10"/><!--寿元-->
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="10"/><!--天谴加值-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+				<li Name="WorldMapFlySpeedAddP" AddV="10"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceFindSpeedAddV" AddV="10"/><!--历练探索速度-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="10"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="10"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="10"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="10"/><!--法宝威力加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="10"/><!--术法伤害加成-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="10"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="10"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="10"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="10"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="10"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_14_NoneHM" Type="Normal">
+		<DisplayName>重塑天道-唤魔</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="0.1"/><!--寿元-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="1"/><!--法宝威力加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="1"/><!--术法伤害加成-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_15_NoneFH" Type="Normal">
+		<DisplayName>重塑天道-凤凰</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="0.1"/><!--寿元-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="1"/><!--法宝威力加成-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_16_NoneCL" Type="Normal">
+		<DisplayName>重塑天道-苍龙</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="0.1"/><!--寿元-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="1"/><!--术法伤害加成-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="-1"/><!--修炼速度加成-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Body_Gong_TaiGST" Type="Normal">
+		<DisplayName>重塑天道-体修太古</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="0.1"/><!--寿元-->
+			</Properties>
+	</Modifier>
+
+</List></ModifierDefs>

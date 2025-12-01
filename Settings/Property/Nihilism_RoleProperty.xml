@@ -1,0 +1,14 @@
+<Properties><List>
+	<Property Name="MaxAge">
+		<DisplayName>寿元</DisplayName>
+		<DisplayValue>{0}年</DisplayValue>
+		<Desc>角色的可以活到的最高年龄。</Desc>
+		<ShowInUI>0</ShowInUI>	
+		<GenerateRandom>0</GenerateRandom>
+		<SupportCustom>1</SupportCustom>
+		
+		<MinValue>0</MinValue>
+		<MaxValue>200000000</MaxValue>
+		<BaseValueS>RaceMaxAge</BaseValueS>
+	</Property>
+</List></Properties>

@@ -1,0 +1,182 @@
+﻿<Stories><List>
+	<Story Name="Story_Item_Nihilism_Gonefa"  Parent="BaseFillingStory">
+		<DisplayName>查阅</DisplayName>
+		<Desc>[NAME]尝试查看其中的内容……</Desc>
+		<Selections>
+			<li>
+				<Display>参悟其他奥妙</Display>
+				<OKResult>
+					<![CDATA[
+					me:AddMsg(XT("[NAME]尝试参悟其中奥妙……"));
+					local nR = me:RandomInt(1,16)
+					if me:GetGongName() == "Gong_Nihilism_None" then 
+						me:AddMsg(XT("[NAME]参悟到了自身功法之秘。"));
+						me:AddModifier("Gong_Nihilism_None");
+					elseif me:GetGongName() == "Body_Nihilism_Gong" then 
+						me:AddMsg(XT("[NAME]参悟到了自身功法之秘。"));
+						me:AddModifier("Nihilism_Gong_Body");
+					else 
+						me:AddMsg(XT("[NAME]参悟到了天地之秘。"));
+						me:AddModifier("Gong_Orgin");
+					end;
+					if 
+						me:CheckFeature("Nihilism_SoulsMasterBorn") == true then 
+						me:AddMsg(XT("[NAME]凭借天地授秘，进行了一次极致突破。"));
+						me:AddModifier("Gong_Nihilism_None");
+					else
+						if nR == 1 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的斗法突破了。"));me:AddModifier("Skills_Base_1");
+						elseif nR == 2 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的丹器突破了。"));me:AddModifier("Skills_Base_2");
+						elseif nR == 3 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的御器突破了。"));me:AddModifier("Skills_Base_3");
+						elseif nR == 4 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的术法突破了。"));me:AddModifier("Skills_Base_4");
+						elseif nR == 5 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的护体突破了。"));me:AddModifier("Skills_Base_5");
+						elseif nR == 6 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的战斗突破了。"));me:AddModifier("Skills_Base_6");
+						elseif nR == 7 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的气感突破了。"));me:AddModifier("Skills_Base_7");
+						elseif nR == 8 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的处事突破了。"));me:AddModifier("Skills_Base_8");
+						elseif nR == 9 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的炼丹突破了。"));me:AddModifier("Skills_Base_9");
+						elseif nR == 10 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的烹饪突破了。"));me:AddModifier("Skills_Base_10");
+						elseif nR == 11 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的版筑突破了。"));me:AddModifier("Skills_Base_11");
+						elseif nR == 12 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的农事突破了。"));me:AddModifier("Skills_Base_12");
+						elseif nR == 13 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的金石突破了。"));me:AddModifier("Skills_Base_13");
+						elseif nR == 14 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的雅艺突破了。"));me:AddModifier("Skills_Base_14");
+						elseif nR == 15 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的炼器突破了。"));me:AddModifier("Skills_Base_15");
+						elseif nR == 16 then
+							me:AddMsg(XT("凭借天地授秘，[NAME]的阵法突破了。"));me:AddModifier("Skills_Base_16");
+						end
+					end;
+					me:TriggerStory("Story_Item_Nihilism_Gonefa");
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>参悟密卷功法</Display>
+				<OKResult>
+					<![CDATA[
+					if 
+					me:CheckFeature("Nihilism_Born") == true or
+					me:CheckFeature("Nihilism_Adult") == true or
+					me:CheckFeature("Nihilism_Special") == true or
+					me:CheckFeature("Nihilism_SoulsMasterBorn") == true or
+					me:CheckFeature("Nihilism_SoulsMasterAdult") == true or
+					me:CheckFeature("Nihilism_SoulsMasterSpecial") == true then 
+						if me:GetGongName() == "Gong_Nihilism_None" then
+							me:AddMsg("[NAME]参悟到了《烬灭归墟诀》更深层的奥义。");
+							me:AddModifier("Gong_Nihilism_None");
+						else
+							me:AddMsg("[NAME]尝试参悟功法，只见一道金光闪过，[IT]掌握了《烬灭归墟诀》的修行之法。");
+							me:UnLockGong("Gong_Nihilism_None");
+							local npcmgr = me.npcObj.PropertyMgr;
+							local npc = me.npcObj;
+							npc:LeaveFlying();
+							npc.JobEngine:ClearJob();
+							npcmgr:AddAge(-(me:GetAge()-6));
+							if npc.LuaHelper:CheckFeature("GongNihilism_MagicZTB") == true then
+								npcmgr:RemoveFeature("GongNihilism_MagicZTB");
+							end
+							npcmgr.Practice:Up2Disciple("Gong_Nihilism_None");
+							npc.LuaHelper:AddTitle("虚无神殿殿主","《烬灭归墟诀》的传人，虚无神殿殿主的继承者。",4);
+						end
+					elseif me:CheckFeature("100000003") == true then
+						if me:GetGongName() == "Body_Nihilism_Gong" then
+							me:AddMsg("[NAME]参悟到了《虚无古道体》更深层的奥义。");
+							me:AddModifier("Nihilism_Gong_Body");
+						else
+							me:AddMsg("[NAME]尝试参悟功法，只见一道金光闪过，[IT]掌握了《虚无古道体》的修行之法。");
+							me:UnLockGong("Body_Nihilism_Gong");
+							local npcmgr = me.npcObj.PropertyMgr;
+							local npc = me.npcObj;
+							npc:LeaveFlying();
+							npc.JobEngine:ClearJob();
+							npcmgr:AddAge(-(me:GetAge()-6));
+							if npc.LuaHelper:CheckFeature("GongNihilism_MagicZTB") == true then
+								npcmgr:RemoveFeature("GongNihilism_MagicZTB");
+							end
+							npcmgr.Practice:Up2Disciple("Body_Nihilism_Gong");
+							npc.LuaHelper:AddTitle("虚无神殿副殿主","《虚无古道体》的传人，虚无神殿副殿主的继承者。",4);
+						end
+					end
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>古修秘闻获取</Display>
+				<OKResult><![CDATA[
+					me:AddSecret(56);
+					me:AddSecret(56);
+					me:AddSecret(56);
+					me:AddSecret(56);
+					me:AddSecret(56);
+					me:TriggerStory("Story_Item_Nihilism_Gonefa");
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>烬灭女性套装</Display>
+				<OKResult><![CDATA[
+					me:DropAwardItem("Item_Nihilism_ClothesG",1,"Item_Other_Nihilism",0,1);
+					me:DropAwardItem("Item_Nihilism_TrousersG",1,"Item_Other_Nihilism",0,1);
+					me:DropAwardItem("Nihilism_Sword",1,"Item_Other_Nihilism",0,1);
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>烬灭男性套装</Display>
+				<OKResult><![CDATA[
+					me:DropAwardItem("Item_Nihilism_Clothes",1,"Item_Other_Nihilism",0,1);
+					me:DropAwardItem("Item_Nihilism_Trousers",1,"Item_Other_Nihilism",0,1);
+					me:DropAwardItem("Nihilism_Sword",1,"Item_Other_Nihilism",0,1);
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>烬灭内门套装</Display>
+				<OKResult><![CDATA[
+					me:DropAwardItem("Item_Nihilism_Clothes",1,"Item_Other_Nihilism",0,1);
+					me:DropAwardItem("Item_Nihilism_Trousers",1,"Item_Other_Nihilism",0,1);
+					me:DropAwardItem("Nihilism_Sword",1,"Item_Other_Nihilism",0,1);
+					me:DropAwardItem("Item_MiBao_Nihilism",6);
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>掌握天命之力</Display>
+				<OKResult>
+				if me:CheckFeature("Nihilism_Bron") == true or
+					me:CheckFeature("Nihilism_TianMingZhe") == true or
+					me:CheckFeature("100000003") == true or
+					me:CheckFeature("100000004") == true then
+					me:AddMsg(XT("[NAME]本就为天命之人，无需再多此一举。"));
+				else
+					me:AddMsg(XT("[NAME]掌握了天命之力，成为了天命者。"));
+					if me:CheckFeature("Nihilism_TianMingZhe") == true then
+						me.npcObj.PropertyMgr:RemoveFeature("Nihilism_TianMingZhe");
+					end
+					me.npcObj.PropertyMgr:AddAge(-(me:GetAge()-12));
+					me.npcObj.PropertyMgr:AddFeature("Nihilism_TianMingZhe");
+				end
+				</OKResult>
+			</li>
+			<li>
+				<Display>放弃</Display>
+				<OKResult>
+					me:AddMsg(XT("[NAME]突然不想参悟了，于是放下了密卷。"));
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+</List></Stories>

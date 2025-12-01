@@ -1,0 +1,140 @@
+<Helps><List>
+	<Help Name="Nihilism_JMGX_000">
+		<Title>【灵魂客栈】烬灭归墟000-基础篇</Title>
+		<Text>
+		<![CDATA[[img]Spr\Nihilism.png[/img]
+
+			所谓修行，便是不断观赏变强的风景，在不断地靠近着这方世界的“极限”。
+			然而随着真相的逐渐探知，这方世界的真正面目已然展现在诸君眼前，但这似乎并不足够，更多贪婪的修行者妄图突破这方天地的桎梏，不甘于陷落这一小天地之中。然而天道残缺，没有外力的借助，可谓毫无可能……
+			然而近日，随着一处异城的降落，这一切似乎，变成了可能……
+		]]>
+		</Text>
+	</Help>
+
+	<Help Name="Nihilism_JMGX_000_QY" Root="Nihilism_JMGX_000">
+		<Title>前言</Title>
+		<Text>
+		<![CDATA[
+			此模组为妄图突破“极限”的修行者所准备，在降落的异城-虚无古城中，隐藏着突破极限的方法。
+			同时，此模组为烬灭归墟系列的前置模组，却非必须安装项，也就是说，如果想单独订阅其他烬灭归墟系列模组的话，也是可行行为。
+			此篇主要为重置修仙模拟器中的各种方面，将会根据文档排序位置进行阐述。
+			目前主要调整的地方为基础属性影响值，法修强度，增强战斗时的战斗强度，其余暂时还未调整。
+			鉴于目前创意工坊里面已经有很多同类型的、更加优秀的模组（例如重塑天道、炼器大修等……），在妄图制作特色模组的雄心壮志（chi xin wang xiang）下，还是决定！做平衡吧，都超模就是不超模了，那直接对基础属性下手不就行了么！
+			然后就是简单说一下这代代版本更迭，一代的绝代天骄，都能走向超模的路线，但是超模的没有特色，于是加上了不同功法的属性加成不同，同时做了很多整合，包括五行功法进阶路线（直接绕过原版强度重构强度的思路），逍遥残卷的创作思路。
+			但是写的都很爽，爽过了之后细细品味一下，没味……太无敌而找不到对手，何尝不是一种削减游戏寿命（这里是模组寿命），于是三代的绝代天骄加强了敌人，各种大能附加属性的增强，以及点化小人之后的属性的侧重。
+			但是后面发现，写不下去了，太杂，太乱，很多东西因为完全是照搬照抄的，只是做了适配性调整，自己根本不熟悉里面的数值与强度。写到最后，感慨一声，算了，开四代吧。
+			于是绝代天骄落幕了，取而代之的是烬灭归墟。
+			相比于三代，里面删除了很多功法的内容，更多的是基础性的调整，如果想体验之前三代的功法，可以直接订阅相关作者的相关功法模组体验，逍遥残卷等我写的自创功法后续也会陆续推出，尽请期待。
+		]]>
+		</Text>
+	</Help>
+
+	<Help Name="Nihilism_JMGX_000_Scripts" Root="Nihilism_JMGX_000">
+		<Title>脚本类文件调整</Title>
+		<Text>
+		<![CDATA[
+			[color=#F75000]1.最大堆叠上限[/color]
+				所有最大堆叠上限大于1的物品，物品上限调整为99999999（PS:8个9）
+			[color=#F75000]2.解锁地点：虚无古城[/color]
+				开局直接解锁地点：虚无古城。（原为获得秘闻，获取秘籍，查阅解锁）
+			[color=#F75000]3.最大门派人数[/color]
+				最大门派人数调整为1000,10000,100000（若开启减少门派人数的难度选项，则会削减为500,5000,50000）
+			[color=#F75000]4.快捷键移动物品[/color]
+				可以通过快捷键立刻移动/拆分/合并物品，具体查看快捷键设置界面。
+			[color=#F75000]5.藏经阁上限[/color]
+				每一个藏经阁建筑，增加藏经阁上限500000。
+			[color=#F75000]6.外门批量制作物品的数量自定义化[/color]
+				外门制作物品数量可自由输入。
+			[color=#F75000]7.地图格子信息显示[/color]
+				可查看地图格子内的信息，如有变化鼠标移开即可。（减少模组列表冗长，模组报错排查的困扰）
+			[color=#F75000]8.动物思绪排序[/color]
+				动物思绪排序归类，相同思绪将排列在一起。
+			[color=#F75000]9.解锁心仪之物[/color]
+				对话一次即满好感，解锁所有信息。
+		]]>
+		</Text>
+	</Help>
+
+	<Help Name="Nihilism_JMGX_000_Settings_Esoterica" Root="Nihilism_JMGX_000">
+		<Title>设定调整-Esoterica篇</Title>
+		<Text>
+		<![CDATA[
+			[color=#F75000]1.功法秘籍无法录入寄托[/color]
+			    所有功法技能无法进行藏经阁录入，元神寄托，增加功法区分度。
+			[color=#F75000]2.功法秘籍无法录入寄托[/color]
+			    所有功法技能无法进行藏经阁录入，元神寄托，增加功法区分度。
+		]]>
+		</Text>
+	</Help>
+
+	<Help Name="Nihilism_JMGX_000_Settings_HumanoidEvolution" Root="Nihilism_JMGX_000">
+		<Title>设定调整-HumanoidEvolution篇</Title>
+		<Text>
+		<![CDATA[
+			[color=#F75000]1.动物思绪调整[/color]
+			    思绪碎片、思绪最大数量调整，能够充足完成固定思绪培养。
+		]]>
+		</Text>
+	</Help>
+
+	<Help Name="Nihilism_JMGX_000_Settings_MapStories" Root="Nihilism_JMGX_000">
+		<Title>设定调整-MapStories篇</Title>
+		<Text>
+		<![CDATA[
+			[color=#F75000]1.搜魂调整[/color]
+			    搜魂必出功法，同时大幅度增强搜魂古修后掉落的秘籍。（提升幅度为1000%）
+			[color=#F75000]2.异界裂缝调整[/color]
+			    原时间限制取消。
+			[color=#F75000]3.代理点自动管理[/color]
+			    代理点事件若不选择，时间截止后会自动择优解诀。
+		]]>
+		</Text>
+	</Help>
+
+	<Help Name="Nihilism_JMGX_000_Settings_MapStories" Root="Nihilism_JMGX_000">
+		<Title>设定调整-MapStories篇</Title>
+		<Text>
+		<![CDATA[
+			[color=#F75000]1.搜魂调整[/color]
+			    搜魂必出功法，同时大幅度增强搜魂古修后掉落的秘籍。（提升幅度为1000%）
+			[color=#F75000]2.异界裂缝调整[/color]
+			    原时间限制取消。
+			[color=#F75000]3.代理点自动管理[/color]
+			    代理点事件若不选择，时间截止后会按照自动代理人内设置进行解决。
+		]]>
+		</Text>
+	</Help>
+
+	<Help Name="Nihilism_JMGX_000_Settings_Npc" Root="Nihilism_JMGX_000">
+		<Title>设定调整-Npc篇</Title>
+		<Text>
+		<![CDATA[
+			[color=#F75000]1.新增轮回者：客栈小二[/color]
+			    客栈 小二（男 人族） 没有仙缘的客栈小二，但是可当为外门首席。
+		]]>
+		</Text>
+	</Help>
+
+	<Help Name="Nihilism_JMGX_000_PlantGroups" Root="Nihilism_JMGX_000">
+		<Title>设定调整-PlantGroups篇</Title>
+		<Text>
+		<![CDATA[
+			[color=#F75000]1.新增三种农田作物[/color]
+			    新增三种农田作物，满足粮食、炼丹基础物资、各种珀所需。
+		]]>
+		</Text>
+	</Help>
+
+	<Help Name="Nihilism_JMGX_000_Property" Root="Nihilism_JMGX_000">
+		<Title>设定调整-Property篇</Title>
+		<Text>
+		<![CDATA[
+			该篇目对涉及要素进行文本阐述，以供各位玩家进行详细的计算。
+			[color=#F75000]寿元[/color]
+			    调整最大值为200000000
+			[color=#F75000]灵气上限[/color]
+			    调整最大值为Infinity（无限大）
+		]]>
+		</Text>
+	</Help>
+</List></Helps>

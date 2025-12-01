@@ -1,0 +1,621 @@
+﻿<ModifierDefs><List>
+	<Modifier Name="Item_Nihilism_Stone" Type="Normal">
+		<DisplayName>烬灭归墟结晶</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="ComfyTMin" AddV="-1000"/><!--最低舒适温度-->
+			<li Name="ComfyTMax" AddV="1000"/><!--最高舒适温度-->
+			<li Name="ToleranceTMin" AddV="-1000"/><!--最低极限温度-->
+			<li Name="ToleranceTMax" AddV="1000"/><!--最高极限温度-->
+			<li Name="IntelligenceSkillEXPConstant" AddV="50000000"/><!--学习速度-->
+			<li Name="LingAbsorbSpeed" AddV="100000000"/><!--灵气吸收速度加成-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Nihilism_Qi" Type="Normal">
+		<DisplayName>烬灭归墟诀·炼气</DisplayName>
+		<MaxStack>100000000</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<EffectBind>
+			<li Path="Effect/System/Shield/ChaosShield" Bip="Dummy001" />
+		</EffectBind>
+		<BaseFive>1,1,1,1,1</BaseFive>
+			<Skills>
+			<!-- 人物技能 -->
+				<li Name="DouFa" LevelOver="100"/><!-- 斗法 -->
+				<li Name="DanQi" LevelOver="100"/><!-- 丹器 -->
+				<li Name="Fabao" LevelOver="100"/><!-- 法宝 -->
+				<li Name="FightSkill" LevelOver="100"/><!-- 术法 -->
+				<li Name="Barrier" LevelOver="100"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="100"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="100"/><!-- 气感 -->
+				<li Name="SocialContact" LevelOver="100"/><!-- 社交 -->
+				<li Name="Medicine" LevelOver="100"/><!-- 岐黄 -->
+				<li Name="Cooking" LevelOver="100"/><!-- 烹饪 -->
+				<li Name="Building" LevelOver="100"/><!-- 建筑 -->
+				<li Name="Farming" LevelOver="100"/><!-- 农事 -->
+				<li Name="Mining" LevelOver="100"/><!-- 采掘 -->
+				<li Name="Art" LevelOver="100"/><!-- 巧匠 -->
+				<li Name="Manual" LevelOver="100"/><!-- 制造 -->
+				<li Name="Zhen" LevelOver="100"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!--属性相关-->
+				<li Name="MaxAge" AddV="100"/><!--寿元-->
+				<li Name="MaxHp" AddV="100"/>
+				<li Name="BaseEmotionAddV" AddV="100"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddV="100"/><!--学习速度-->
+				<li Name="VisionRadius" AddV="100"/><!--感知范围-->
+				<li Name="MoveSpeed" AddV="100"/><!--移动速度-->
+				<li Name="RecoveryPower" AddV="100"/><!--自然恢复力-->
+				<li Name="PainTolerance" AddV="100"/><!--疼痛极限-->
+				<li Name="NightmareHappenPercent" AddV="-100"/><!--噩梦发生几率-->
+				<li Name="NiceDreamHappenPercent" AddV="100"/><!--美梦发生几率-->
+				<li Name="FatigueConsumeConstant" AddV="-100"/><!--精力消耗速度加成-->
+				<li Name="FatigueRecoveryConstant" AddV="100"/><!--精力补充加成-->
+				<li Name="NutritionConsumeConstant" AddV="-100"/><!--食物消耗速度加成-->
+				<li Name="NutritionRecoveryConstant" AddV="100"/><!--食物补充加成-->
+				<li Name="WaterConsumeConstant" AddV="-100"/><!--饮水消耗速度加成-->
+				<li Name="WaterRecoveryConstant" AddV="100"/><!--饮水补充加成-->
+				<li Name="HappyConsumeConstant" AddV="-100"/><!--娱乐消耗速度加成-->
+				<li Name="HappyRecoveryConstant" AddV="100"/><!--娱乐补充加成-->
+				<li Name="PracticeFoodConsumeConstant" AddV="-100"/><!--精元消耗速度加成-->
+				<li Name="PracticeFoodRecoveryConstant" AddV="100"/><!--精元补充加成-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="100"/><!--内门伤自然恢复力-->
+				<li Name="ComfyTMin" AddV="-100"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="100"/><!--最高舒适温度-->
+				<li Name="ToleranceTMin" AddV="-100"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="100"/><!--最高极限温度-->
+				<!--工作相关-->
+				<li Name="GlobalEfficiency" AddV="100"/><!--全局工作速度-->
+				<li Name="ButcherYieldEfficiency" AddV="100"/><!--屠宰技巧，皮毛肉类的产量比率-->
+				<li Name="PlantHarvestYieldEfficiency" AddV="100"/><!--收获技巧，农作物的产量比率。-->
+				<li Name="MiningYieldEfficiency" AddV="100"/><!--采掘技巧，金属的产量比率。注意只有在挖矿时才有，挖岩石时不生效。-->                                
+				<li Name="MadeQualityAddValue" AddV="100"/><!--制作品质加值，成品完成时的品质加值。这个加值在执行任何产物有品质值的制作任务时都会生效，例如打铁，做衣服，当然也包括做艺术品本身。-->
+				<li Name="ManufactureRealQualityPercentMin" AddV="100"/><!--制作品质，制作产物随机范围-->
+				<li Name="ManufactureRealQualityPercentMax" AddV="100"/>
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="-100"/><!--天谴加值-->
+				<li Name="PotentialOfBasepracticeAddValue" AddV="100"/><!--潜力加值，影响筑基速度。-->
+				<li Name="BasepracticeSpeedCoefficient" AddV="100"/><!--筑基速度加成-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="100"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="100"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="100"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddV="100"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="LingAbsorbSpeed" AddV="100"/><!--灵气吸收速度加成-->
+				<li Name="NpcLingMaxValue" AddV="100"/><!--灵气值-->
+				<li Name="FabaoMake_SpeedAddV" AddV="100"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_SuccessRateAddV" AddV="100"/><!--法宝炼制成功率加值-->
+				<li Name="FabaoMake_LingInheritRateAddV" AddV="100"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+				<li Name="FabaoMake_QualityAddV" AddV="100"/><!--法宝炼制品质加值，成品品质的加值。-->
+				<li Name="FabaoMake_TwelveRateChance" AddV="100"/><!--神器炼成基础几率-->
+				<li Name="DanMake_SpeedAddV" AddV="100"/><!--丹药炼制速度-->
+				<li Name="DanMake_SuccessRate" AddV="100"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+				<li Name="DanMake_Yield" AddV="100"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+				<li Name="PracticeRateAddPFromDan" AddV="100"/><!--瓶颈突破概率加成系数-->
+				<li Name="WorldMapFlySpeedAddP" AddV="100"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceNeckTimeCostCoefficient" AddV="100"/><!--历练型瓶颈时间放大系数，-->
+				<li Name="NeckCountdownAddV" AddV="100"/><!--瓶颈倒计时推迟时间。秒-->
+				<li Name="AbilityLvAddV" AddV="-100"/><!--道行加值-->
+				<li Name="ExperienceFindSpeedAddV" AddV="100"/><!--历练探索速度-->
+				<!--<li Name="ExperiencePrestigeAddP"  AddV="100"/>历练声望放大系数-->
+				<!--<li Name="EsotericaNum"  AddV="100"/>秘籍数量限制-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="100"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="100"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="100"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="100"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddV="100"/><!--法宝灵气恢复速度加成-->
+				<li Name="NpcFight_FabaoCoolDownAddP" AddV="-100"/><!--法宝攻击间隔加成-->
+				<li Name="NpcFight_FabaoMaxLingAddP" AddV="100"/><!--法宝灵气最大值加成-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="100"/><!--法宝击退距离加成-->
+				<li Name="NpcFight_FabaoFlySpeedAddP" AddV="100"/><!--法宝飞行速度加成-->
+				<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="100"/><!--法宝转向速度加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="100"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="100"/><!--法宝拖尾长度加成-->
+				<li Name="NpcFight_SpellLingCostAddP" AddV="-100"/><!--术法灵气消耗加成-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddV="-100"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="100"/><!--术法伤害加成-->
+				<li Name="NpcFight_SpellCoolDownAddP" AddV="-100"/><!--术法冷却时间加成-->
+				<li Name="NpcFight_ShieldConversionRate" AddV="100"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="100"/><!--护盾强度加成-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="100"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="100"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="100"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="100"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="100"/><!--护盾土属性伤害抗性-->
+			</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Nihilism_Dan1" Type="Normal">
+		<DisplayName>烬灭归墟诀·结丹</DisplayName>
+		<MaxStack>100000000</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<EffectBind>
+			<li Path="Effect/gsq/Prefab/YaoAngerFire" Bip="Dummy001"/>
+		</EffectBind>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Skills>
+			<!-- 人物技能 -->
+			<li Name="DouFa" LevelOver="10000"/><!-- 斗法 -->
+			<li Name="DanQi" LevelOver="10000"/><!-- 丹器 -->
+			<li Name="Fabao" LevelOver="10000"/><!-- 法宝 -->
+			<li Name="FightSkill" LevelOver="10000"/><!-- 术法 -->
+			<li Name="Barrier" LevelOver="10000"/><!-- 护体 -->
+			<li Name="Fight" LevelOver="10000"/><!-- 御物 -->
+			<li Name="Qi" LevelOver="10000"/><!-- 气感 -->
+			<li Name="SocialContact" LevelOver="10000"/><!-- 社交 -->
+			<li Name="Medicine" LevelOver="10000"/><!-- 岐黄 -->
+			<li Name="Cooking" LevelOver="10000"/><!-- 烹饪 -->
+			<li Name="Building" LevelOver="10000"/><!-- 建筑 -->
+			<li Name="Farming" LevelOver="10000"/><!-- 农事 -->
+			<li Name="Mining" LevelOver="10000"/><!-- 采掘 -->
+			<li Name="Art" LevelOver="10000"/><!-- 巧匠 -->
+			<li Name="Manual" LevelOver="10000"/><!-- 制造 -->
+			<li Name="Zhen" LevelOver="10000"/><!-- 阵法 -->
+		</Skills>
+		<Properties>
+			<!--属性相关-->
+			<li Name="MaxAge" AddV="10000"/><!--寿元-->
+			<li Name="MaxHp" AddV="10000"/>
+			<li Name="BaseEmotionAddV" AddV="10000"/><!--心情基础值-->
+			<li Name="IntelligenceSkillEXPConstant" AddV="10000"/><!--学习速度-->
+			<li Name="VisionRadius" AddV="10000"/><!--感知范围-->
+			<li Name="MoveSpeed" AddV="10000"/><!--移动速度-->
+			<li Name="RecoveryPower" AddV="10000"/><!--自然恢复力-->
+			<li Name="PainTolerance" AddV="10000"/><!--疼痛极限-->
+			<li Name="NightmareHappenPercent" AddV="-10000"/><!--噩梦发生几率-->
+			<li Name="NiceDreamHappenPercent" AddV="10000"/><!--美梦发生几率-->
+			<li Name="FatigueConsumeConstant" AddV="-10000"/><!--精力消耗速度加成-->
+			<li Name="FatigueRecoveryConstant" AddV="10000"/><!--精力补充加成-->
+			<li Name="NutritionConsumeConstant" AddV="-10000"/><!--食物消耗速度加成-->
+			<li Name="NutritionRecoveryConstant" AddV="10000"/><!--食物补充加成-->
+			<li Name="WaterConsumeConstant" AddV="-10000"/><!--饮水消耗速度加成-->
+			<li Name="WaterRecoveryConstant" AddV="10000"/><!--饮水补充加成-->
+			<li Name="HappyConsumeConstant" AddV="-10000"/><!--娱乐消耗速度加成-->
+			<li Name="HappyRecoveryConstant" AddV="10000"/><!--娱乐补充加成-->
+			<li Name="PracticeFoodConsumeConstant" AddV="-10000"/><!--精元消耗速度加成-->
+			<li Name="PracticeFoodRecoveryConstant" AddV="10000"/><!--精元补充加成-->
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="10000"/><!--内门伤自然恢复力-->
+			<li Name="ComfyTMin" AddV="-10000"/><!--最低舒适温度-->
+			<li Name="ComfyTMax" AddV="10000"/><!--最高舒适温度-->
+			<li Name="ToleranceTMin" AddV="-10000"/><!--最低极限温度-->
+			<li Name="ToleranceTMax" AddV="10000"/><!--最高极限温度-->
+			<!--工作相关-->
+			<li Name="GlobalEfficiency" AddV="10000"/><!--全局工作速度-->
+			<li Name="ButcherYieldEfficiency" AddV="10000"/><!--屠宰技巧，皮毛肉类的产量比率-->
+			<li Name="PlantHarvestYieldEfficiency" AddV="10000"/><!--收获技巧，农作物的产量比率。-->
+			<li Name="MiningYieldEfficiency" AddV="10000"/><!--采掘技巧，金属的产量比率。注意只有在挖矿时才有，挖岩石时不生效。-->
+			<li Name="MadeQualityAddValue" AddV="10000"/><!--制作品质加值，成品完成时的品质加值。这个加值在执行任何产物有品质值的制作任务时都会生效，例如打铁，做衣服，当然也包括做艺术品本身。-->
+			<li Name="ManufactureRealQualityPercentMin" AddV="10000"/><!--制作品质，制作产物随机范围-->
+			<li Name="ManufactureRealQualityPercentMax" AddV="10000"/>
+			<!--修真相关-->
+			<li Name="GodPenaltyAddV" AddV="-10000"/><!--天谴加值-->
+			<li Name="PotentialOfBasepracticeAddValue" AddV="10000"/><!--潜力加值，影响筑基速度。-->
+			<li Name="BasepracticeSpeedCoefficient" AddV="10000"/><!--筑基速度加成-->
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="10000"/><!--修炼速度加成-->
+			<li Name="MindStateBaseValue" AddV="10000"/><!--心境的基础值-->
+			<li Name="SpeedOfMindStateCoefficient" AddV="10000"/><!--心境稳定程度-->
+			<li Name="InspirationCoefficient" AddV="10000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+			<li Name="LingAbsorbSpeed" AddV="10000"/><!--灵气吸收速度加成-->
+			<li Name="NpcLingMaxValue" AddV="10000"/><!--灵气值-->
+			<li Name="FabaoMake_SpeedAddV" AddV="10000"/><!--法宝炼制速度加值-->
+			<li Name="FabaoMake_SuccessRateAddV" AddV="10000"/><!--法宝炼制成功率加值-->
+			<li Name="FabaoMake_LingInheritRateAddV" AddV="10000"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+			<li Name="FabaoMake_QualityAddV" AddV="10000"/><!--法宝炼制品质加值，成品品质的加值。-->
+			<li Name="FabaoMake_TwelveRateChance" AddV="10000"/><!--神器炼成基础几率-->
+			<li Name="DanMake_SpeedAddV" AddV="10000"/><!--丹药炼制速度-->
+			<li Name="DanMake_SuccessRate" AddV="10000"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+			<li Name="DanMake_Yield" AddV="10000"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+			<li Name="PracticeRateAddPFromDan" AddV="10000"/><!--瓶颈突破概率加成系数-->
+			<li Name="WorldMapFlySpeedAddP" AddV="10000"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+			<li Name="ExperienceNeckTimeCostCoefficient" AddV="10000"/><!--历练型瓶颈时间放大系数，-->
+			<li Name="NeckCountdownAddV" AddV="10000"/><!--瓶颈倒计时推迟时间。秒-->
+			<li Name="AbilityLvAddV" AddV="-10000"/><!--道行加值-->
+			<li Name="ExperienceFindSpeedAddV" AddV="10000"/><!--历练探索速度-->
+			<!--<li Name="ExperiencePrestigeAddP"  AddV="10000"/>历练声望放大系数-->
+			<!--<li Name="EsotericaNum"  AddV="10000"/>秘籍数量限制-->
+			<!-- 战斗 -->
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="10000"/><!--法宝回灵倍率-->
+			<li Name="NpcFight_BaseHitChance" AddV="10000"/><!--战斗命中-->
+			<li Name="NpcFight_BaseDodgeChance" AddV="10000"/><!--战斗闪避-->
+			<li Name="NpcFight_FabaoPowerAddP" AddV="10000"/><!--法宝威力加成-->
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddV="10000"/><!--法宝灵气恢复速度加成-->
+			<li Name="NpcFight_FabaoCoolDownAddP" AddV="-10000"/><!--法宝攻击间隔加成-->
+			<li Name="NpcFight_FabaoMaxLingAddP" AddV="10000"/><!--法宝灵气最大值加成-->
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="10000"/><!--法宝击退距离加成-->
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddV="10000"/><!--法宝飞行速度加成-->
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="10000"/><!--法宝转向速度加成-->
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="10000"/><!--法宝击退距离抗性-->
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="10000"/><!--法宝拖尾长度加成-->
+			<li Name="NpcFight_SpellLingCostAddP" AddV="-10000"/><!--术法灵气消耗加成-->
+			<li Name="NpcFight_SpellCastTimeAddP" AddV="-10000"/><!--术法吟唱时间加成-->
+			<li Name="NpcFight_SpellPowerAddP" AddV="10000"/><!--术法伤害加成-->
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-10000"/><!--术法冷却时间加成-->
+			<li Name="NpcFight_ShieldConversionRate" AddV="10000"/><!--护盾强度加值-->
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="10000"/><!--护盾强度加成-->
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="10000"/><!--护盾金属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="10000"/><!--护盾木属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="10000"/><!--护盾水属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="10000"/><!--护盾火属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="10000"/><!--护盾土属性伤害抗性-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Nihilism_Dan2" Type="Normal">
+		<DisplayName>烬灭归墟诀·金丹</DisplayName>
+		<MaxStack>100000000</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<EffectBind>
+			<li Path="Effect/gsq/Prefab/zhulong/Fx_zhulong_zanian01" Bip="Dummy001" />
+		</EffectBind>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Skills>
+			<!-- 人物技能 -->
+			<li Name="DouFa" LevelOver="100000"/><!-- 斗法 -->
+			<li Name="DanQi" LevelOver="100000"/><!-- 丹器 -->
+			<li Name="Fabao" LevelOver="100000"/><!-- 法宝 -->
+			<li Name="FightSkill" LevelOver="100000"/><!-- 术法 -->
+			<li Name="Barrier" LevelOver="100000"/><!-- 护体 -->
+			<li Name="Fight" LevelOver="100000"/><!-- 御物 -->
+			<li Name="Qi" LevelOver="100000"/><!-- 气感 -->
+			<li Name="SocialContact" LevelOver="100000"/><!-- 社交 -->
+			<li Name="Medicine" LevelOver="100000"/><!-- 岐黄 -->
+			<li Name="Cooking" LevelOver="100000"/><!-- 烹饪 -->
+			<li Name="Building" LevelOver="100000"/><!-- 建筑 -->
+			<li Name="Farming" LevelOver="100000"/><!-- 农事 -->
+			<li Name="Mining" LevelOver="100000"/><!-- 采掘 -->
+			<li Name="Art" LevelOver="100000"/><!-- 巧匠 -->
+			<li Name="Manual" LevelOver="100000"/><!-- 制造 -->
+			<li Name="Zhen" LevelOver="100000"/><!-- 阵法 -->
+		</Skills>
+		<Properties>
+			<!--属性相关-->
+			<li Name="MaxAge" AddV="100000"/><!--寿元-->
+			<li Name="MaxHp" AddV="100000"/>
+			<li Name="BaseEmotionAddV" AddV="100000"/><!--心情基础值-->
+			<li Name="IntelligenceSkillEXPConstant" AddV="100000"/><!--学习速度-->
+			<li Name="VisionRadius" AddV="100000"/><!--感知范围-->
+			<li Name="MoveSpeed" AddV="100000"/><!--移动速度-->
+			<li Name="RecoveryPower" AddV="100000"/><!--自然恢复力-->
+			<li Name="PainTolerance" AddV="100000"/><!--疼痛极限-->
+			<li Name="NightmareHappenPercent" AddV="-100000"/><!--噩梦发生几率-->
+			<li Name="NiceDreamHappenPercent" AddV="100000"/><!--美梦发生几率-->
+			<li Name="FatigueConsumeConstant" AddV="-100000"/><!--精力消耗速度加成-->
+			<li Name="FatigueRecoveryConstant" AddV="100000"/><!--精力补充加成-->
+			<li Name="NutritionConsumeConstant" AddV="-100000"/><!--食物消耗速度加成-->
+			<li Name="NutritionRecoveryConstant" AddV="100000"/><!--食物补充加成-->
+			<li Name="WaterConsumeConstant" AddV="-100000"/><!--饮水消耗速度加成-->
+			<li Name="WaterRecoveryConstant" AddV="100000"/><!--饮水补充加成-->
+			<li Name="HappyConsumeConstant" AddV="-100000"/><!--娱乐消耗速度加成-->
+			<li Name="HappyRecoveryConstant" AddV="100000"/><!--娱乐补充加成-->
+			<li Name="PracticeFoodConsumeConstant" AddV="-100000"/><!--精元消耗速度加成-->
+			<li Name="PracticeFoodRecoveryConstant" AddV="100000"/><!--精元补充加成-->
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="100000"/><!--内门伤自然恢复力-->
+			<li Name="ComfyTMin" AddV="-100000"/><!--最低舒适温度-->
+			<li Name="ComfyTMax" AddV="100000"/><!--最高舒适温度-->
+			<li Name="ToleranceTMin" AddV="-100000"/><!--最低极限温度-->
+			<li Name="ToleranceTMax" AddV="100000"/><!--最高极限温度-->
+			<!--工作相关-->
+			<li Name="GlobalEfficiency" AddV="100000"/><!--全局工作速度-->
+			<li Name="ButcherYieldEfficiency" AddV="100000"/><!--屠宰技巧，皮毛肉类的产量比率-->
+			<li Name="PlantHarvestYieldEfficiency" AddV="100000"/><!--收获技巧，农作物的产量比率。-->
+			<li Name="MiningYieldEfficiency" AddV="100000"/><!--采掘技巧，金属的产量比率。注意只有在挖矿时才有，挖岩石时不生效。-->
+			<li Name="MadeQualityAddValue" AddV="100000"/><!--制作品质加值，成品完成时的品质加值。这个加值在执行任何产物有品质值的制作任务时都会生效，例如打铁，做衣服，当然也包括做艺术品本身。-->
+			<li Name="ManufactureRealQualityPercentMin" AddV="100000"/><!--制作品质，制作产物随机范围-->
+			<li Name="ManufactureRealQualityPercentMax" AddV="100000"/>
+			<!--修真相关-->
+			<li Name="GodPenaltyAddV" AddV="-100000"/><!--天谴加值-->
+			<li Name="PotentialOfBasepracticeAddValue" AddV="100000"/><!--潜力加值，影响筑基速度。-->
+			<li Name="BasepracticeSpeedCoefficient" AddV="100000"/><!--筑基速度加成-->
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="100000"/><!--修炼速度加成-->
+			<li Name="MindStateBaseValue" AddV="100000"/><!--心境的基础值-->
+			<li Name="SpeedOfMindStateCoefficient" AddV="100000"/><!--心境稳定程度-->
+			<li Name="InspirationCoefficient" AddV="100000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+			<li Name="LingAbsorbSpeed" AddV="100000"/><!--灵气吸收速度加成-->
+			<li Name="NpcLingMaxValue" AddV="100000"/><!--灵气值-->
+			<li Name="FabaoMake_SpeedAddV" AddV="100000"/><!--法宝炼制速度加值-->
+			<li Name="FabaoMake_SuccessRateAddV" AddV="100000"/><!--法宝炼制成功率加值-->
+			<li Name="FabaoMake_LingInheritRateAddV" AddV="100000"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+			<li Name="FabaoMake_QualityAddV" AddV="100000"/><!--法宝炼制品质加值，成品品质的加值。-->
+			<li Name="FabaoMake_TwelveRateChance" AddV="100000"/><!--神器炼成基础几率-->
+			<li Name="DanMake_SpeedAddV" AddV="100000"/><!--丹药炼制速度-->
+			<li Name="DanMake_SuccessRate" AddV="100000"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+			<li Name="DanMake_Yield" AddV="100000"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+			<li Name="PracticeRateAddPFromDan" AddV="100000"/><!--瓶颈突破概率加成系数-->
+			<li Name="WorldMapFlySpeedAddP" AddV="100000"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+			<li Name="ExperienceNeckTimeCostCoefficient" AddV="100000"/><!--历练型瓶颈时间放大系数，-->
+			<li Name="NeckCountdownAddV" AddV="100000"/><!--瓶颈倒计时推迟时间。秒-->
+			<li Name="AbilityLvAddV" AddV="-100000"/><!--道行加值-->
+			<li Name="ExperienceFindSpeedAddV" AddV="100000"/><!--历练探索速度-->
+			<!--<li Name="ExperiencePrestigeAddP"  AddV="100000"/>历练声望放大系数-->
+			<!--<li Name="EsotericaNum"  AddV="100000"/>秘籍数量限制-->
+			<!-- 战斗 -->
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="100000"/><!--法宝回灵倍率-->
+			<li Name="NpcFight_BaseHitChance" AddV="100000"/><!--战斗命中-->
+			<li Name="NpcFight_BaseDodgeChance" AddV="100000"/><!--战斗闪避-->
+			<li Name="NpcFight_FabaoPowerAddP" AddV="100000"/><!--法宝威力加成-->
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddV="100000"/><!--法宝灵气恢复速度加成-->
+			<li Name="NpcFight_FabaoCoolDownAddP" AddV="-100000"/><!--法宝攻击间隔加成-->
+			<li Name="NpcFight_FabaoMaxLingAddP" AddV="100000"/><!--法宝灵气最大值加成-->
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="100000"/><!--法宝击退距离加成-->
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddV="100000"/><!--法宝飞行速度加成-->
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="100000"/><!--法宝转向速度加成-->
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="100000"/><!--法宝击退距离抗性-->
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="100000"/><!--法宝拖尾长度加成-->
+			<li Name="NpcFight_SpellLingCostAddP" AddV="-100000"/><!--术法灵气消耗加成-->
+			<li Name="NpcFight_SpellCastTimeAddP" AddV="-100000"/><!--术法吟唱时间加成-->
+			<li Name="NpcFight_SpellPowerAddP" AddV="100000"/><!--术法伤害加成-->
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-100000"/><!--术法冷却时间加成-->
+			<li Name="NpcFight_ShieldConversionRate" AddV="100000"/><!--护盾强度加值-->
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="100000"/><!--护盾强度加成-->
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="100000"/><!--护盾金属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="100000"/><!--护盾木属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="100000"/><!--护盾水属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="100000"/><!--护盾火属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="100000"/><!--护盾土属性伤害抗性-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Nihilism_God" Type="Normal">
+		<DisplayName>烬灭归墟诀·元神</DisplayName>
+		<MaxStack>100000000</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<EffectBind>
+			<li Path="Effect/gsq/Prefab/zhulong/Fx_zhulong_zuinie01" Bip="Dummy001" />
+		</EffectBind>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Skills>
+			<!-- 人物技能 -->
+			<li Name="DouFa" LevelOver="1000000"/><!-- 斗法 -->
+			<li Name="DanQi" LevelOver="1000000"/><!-- 丹器 -->
+			<li Name="Fabao" LevelOver="1000000"/><!-- 法宝 -->
+			<li Name="FightSkill" LevelOver="1000000"/><!-- 术法 -->
+			<li Name="Barrier" LevelOver="1000000"/><!-- 护体 -->
+			<li Name="Fight" LevelOver="1000000"/><!-- 御物 -->
+			<li Name="Qi" LevelOver="1000000"/><!-- 气感 -->
+			<li Name="SocialContact" LevelOver="1000000"/><!-- 社交 -->
+			<li Name="Medicine" LevelOver="1000000"/><!-- 岐黄 -->
+			<li Name="Cooking" LevelOver="1000000"/><!-- 烹饪 -->
+			<li Name="Building" LevelOver="1000000"/><!-- 建筑 -->
+			<li Name="Farming" LevelOver="1000000"/><!-- 农事 -->
+			<li Name="Mining" LevelOver="1000000"/><!-- 采掘 -->
+			<li Name="Art" LevelOver="1000000"/><!-- 巧匠 -->
+			<li Name="Manual" LevelOver="1000000"/><!-- 制造 -->
+			<li Name="Zhen" LevelOver="1000000"/><!-- 阵法 -->
+		</Skills>
+		<Properties>
+			<!--属性相关-->
+			<li Name="MaxAge" AddV="1000000"/><!--寿元-->
+			<li Name="MaxHp" AddV="1000000"/>
+			<li Name="BaseEmotionAddV" AddV="1000000"/><!--心情基础值-->
+			<li Name="IntelligenceSkillEXPConstant" AddV="1000000"/><!--学习速度-->
+			<li Name="VisionRadius" AddV="1000000"/><!--感知范围-->
+			<li Name="MoveSpeed" AddV="1000000"/><!--移动速度-->
+			<li Name="RecoveryPower" AddV="1000000"/><!--自然恢复力-->
+			<li Name="PainTolerance" AddV="1000000"/><!--疼痛极限-->
+			<li Name="NightmareHappenPercent" AddV="-1000000"/><!--噩梦发生几率-->
+			<li Name="NiceDreamHappenPercent" AddV="1000000"/><!--美梦发生几率-->
+			<li Name="FatigueConsumeConstant" AddV="-1000000"/><!--精力消耗速度加成-->
+			<li Name="FatigueRecoveryConstant" AddV="1000000"/><!--精力补充加成-->
+			<li Name="NutritionConsumeConstant" AddV="-1000000"/><!--食物消耗速度加成-->
+			<li Name="NutritionRecoveryConstant" AddV="1000000"/><!--食物补充加成-->
+			<li Name="WaterConsumeConstant" AddV="-1000000"/><!--饮水消耗速度加成-->
+			<li Name="WaterRecoveryConstant" AddV="1000000"/><!--饮水补充加成-->
+			<li Name="HappyConsumeConstant" AddV="-1000000"/><!--娱乐消耗速度加成-->
+			<li Name="HappyRecoveryConstant" AddV="1000000"/><!--娱乐补充加成-->
+			<li Name="PracticeFoodConsumeConstant" AddV="-1000000"/><!--精元消耗速度加成-->
+			<li Name="PracticeFoodRecoveryConstant" AddV="1000000"/><!--精元补充加成-->
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="1000000"/><!--内门伤自然恢复力-->
+			<li Name="ComfyTMin" AddV="-1000000"/><!--最低舒适温度-->
+			<li Name="ComfyTMax" AddV="1000000"/><!--最高舒适温度-->
+			<li Name="ToleranceTMin" AddV="-1000000"/><!--最低极限温度-->
+			<li Name="ToleranceTMax" AddV="1000000"/><!--最高极限温度-->
+			<!--工作相关-->
+			<li Name="GlobalEfficiency" AddV="1000000"/><!--全局工作速度-->
+			<li Name="ButcherYieldEfficiency" AddV="1000000"/><!--屠宰技巧，皮毛肉类的产量比率-->
+			<li Name="PlantHarvestYieldEfficiency" AddV="1000000"/><!--收获技巧，农作物的产量比率。-->
+			<li Name="MiningYieldEfficiency" AddV="1000000"/><!--采掘技巧，金属的产量比率。注意只有在挖矿时才有，挖岩石时不生效。-->
+			<li Name="MadeQualityAddValue" AddV="1000000"/><!--制作品质加值，成品完成时的品质加值。这个加值在执行任何产物有品质值的制作任务时都会生效，例如打铁，做衣服，当然也包括做艺术品本身。-->
+			<li Name="ManufactureRealQualityPercentMin" AddV="1000000"/><!--制作品质，制作产物随机范围-->
+			<li Name="ManufactureRealQualityPercentMax" AddV="1000000"/>
+			<!--修真相关-->
+			<li Name="GodPenaltyAddV" AddV="-1000000"/><!--天谴加值-->
+			<li Name="PotentialOfBasepracticeAddValue" AddV="1000000"/><!--潜力加值，影响筑基速度。-->
+			<li Name="BasepracticeSpeedCoefficient" AddV="1000000"/><!--筑基速度加成-->
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="1000000"/><!--修炼速度加成-->
+			<li Name="MindStateBaseValue" AddV="1000000"/><!--心境的基础值-->
+			<li Name="SpeedOfMindStateCoefficient" AddV="1000000"/><!--心境稳定程度-->
+			<li Name="InspirationCoefficient" AddV="1000000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+			<li Name="LingAbsorbSpeed" AddV="1000000"/><!--灵气吸收速度加成-->
+			<li Name="NpcLingMaxValue" AddV="1000000"/><!--灵气值-->
+			<li Name="FabaoMake_SpeedAddV" AddV="1000000"/><!--法宝炼制速度加值-->
+			<li Name="FabaoMake_SuccessRateAddV" AddV="1000000"/><!--法宝炼制成功率加值-->
+			<li Name="FabaoMake_LingInheritRateAddV" AddV="1000000"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+			<li Name="FabaoMake_QualityAddV" AddV="1000000"/><!--法宝炼制品质加值，成品品质的加值。-->
+			<li Name="FabaoMake_TwelveRateChance" AddV="1000000"/><!--神器炼成基础几率-->
+			<li Name="DanMake_SpeedAddV" AddV="1000000"/><!--丹药炼制速度-->
+			<li Name="DanMake_SuccessRate" AddV="1000000"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+			<li Name="DanMake_Yield" AddV="1000000"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+			<li Name="PracticeRateAddPFromDan" AddV="1000000"/><!--瓶颈突破概率加成系数-->
+			<li Name="WorldMapFlySpeedAddP" AddV="1000000"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+			<li Name="ExperienceNeckTimeCostCoefficient" AddV="1000000"/><!--历练型瓶颈时间放大系数，-->
+			<li Name="NeckCountdownAddV" AddV="1000000"/><!--瓶颈倒计时推迟时间。秒-->
+			<li Name="AbilityLvAddV" AddV="-1000000"/><!--道行加值-->
+			<li Name="ExperienceFindSpeedAddV" AddV="1000000"/><!--历练探索速度-->
+			<!--<li Name="ExperiencePrestigeAddP"  AddV="1000000"/>历练声望放大系数-->
+			<!--<li Name="EsotericaNum"  AddV="1000000"/>秘籍数量限制-->
+			<!-- 战斗 -->
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="1000000"/><!--法宝回灵倍率-->
+			<li Name="NpcFight_BaseHitChance" AddV="1000000"/><!--战斗命中-->
+			<li Name="NpcFight_BaseDodgeChance" AddV="1000000"/><!--战斗闪避-->
+			<li Name="NpcFight_FabaoPowerAddP" AddV="1000000"/><!--法宝威力加成-->
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddV="1000000"/><!--法宝灵气恢复速度加成-->
+			<li Name="NpcFight_FabaoCoolDownAddP" AddV="-1000000"/><!--法宝攻击间隔加成-->
+			<li Name="NpcFight_FabaoMaxLingAddP" AddV="1000000"/><!--法宝灵气最大值加成-->
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="1000000"/><!--法宝击退距离加成-->
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddV="1000000"/><!--法宝飞行速度加成-->
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="1000000"/><!--法宝转向速度加成-->
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="1000000"/><!--法宝击退距离抗性-->
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="1000000"/><!--法宝拖尾长度加成-->
+			<li Name="NpcFight_SpellLingCostAddP" AddV="-1000000"/><!--术法灵气消耗加成-->
+			<li Name="NpcFight_SpellCastTimeAddP" AddV="-1000000"/><!--术法吟唱时间加成-->
+			<li Name="NpcFight_SpellPowerAddP" AddV="1000000"/><!--术法伤害加成-->
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-1000000"/><!--术法冷却时间加成-->
+			<li Name="NpcFight_ShieldConversionRate" AddV="1000000"/><!--护盾强度加值-->
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="1000000"/><!--护盾强度加成-->
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="1000000"/><!--护盾金属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="1000000"/><!--护盾木属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="1000000"/><!--护盾水属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="1000000"/><!--护盾火属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="1000000"/><!--护盾土属性伤害抗性-->
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Gong_Nihilism_God2" Type="Normal">
+		<DisplayName>烬灭归墟诀·真仙</DisplayName>
+		<MaxStack>100000000</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<EffectBind>
+			<li Path="Effect/System/fx_daneng" Bip="Dummy001" />
+		</EffectBind>
+		<BaseFive>10,10,10,10,10</BaseFive>
+		<Skills>
+		<!-- 人物技能 -->
+			<li Name="DouFa" LevelOver="50000000"/><!-- 斗法 -->
+			<li Name="DanQi" LevelOver="50000000"/><!-- 丹器 -->
+			<li Name="Fabao" LevelOver="50000000"/><!-- 法宝 -->
+			<li Name="FightSkill" LevelOver="50000000"/><!-- 术法 -->
+			<li Name="Barrier" LevelOver="50000000"/><!-- 护体 -->
+			<li Name="Fight" LevelOver="50000000"/><!-- 御物 -->
+			<li Name="Qi" LevelOver="50000000"/><!-- 气感 -->
+			<li Name="SocialContact" LevelOver="50000000"/><!-- 社交 -->
+			<li Name="Medicine" LevelOver="50000000"/><!-- 岐黄 -->
+			<li Name="Cooking" LevelOver="50000000"/><!-- 烹饪 -->
+			<li Name="Building" LevelOver="50000000"/><!-- 建筑 -->
+			<li Name="Farming" LevelOver="50000000"/><!-- 农事 -->
+			<li Name="Mining" LevelOver="50000000"/><!-- 采掘 -->
+			<li Name="Art" LevelOver="50000000"/><!-- 巧匠 -->
+			<li Name="Manual" LevelOver="50000000"/><!-- 制造 -->
+			<li Name="Zhen" LevelOver="50000000"/><!-- 阵法 -->
+		</Skills>
+		<Properties>
+			<!--属性相关-->
+			<li Name="MaxAge" AddV="50000000"/><!--寿元-->
+			<li Name="MaxHp" AddV="50000000"/>
+			<li Name="BaseEmotionAddV" AddV="50000000"/><!--心情基础值-->
+			<li Name="IntelligenceSkillEXPConstant" AddV="50000000"/><!--学习速度-->
+			<li Name="VisionRadius" AddV="50000000"/><!--感知范围-->
+			<li Name="MoveSpeed" AddV="50000000"/><!--移动速度-->
+			<li Name="RecoveryPower" AddV="50000000"/><!--自然恢复力-->
+			<li Name="PainTolerance" AddV="50000000"/><!--疼痛极限-->
+			<li Name="NightmareHappenPercent" AddV="-50000000"/><!--噩梦发生几率-->
+			<li Name="NiceDreamHappenPercent" AddV="50000000"/><!--美梦发生几率-->
+			<li Name="FatigueConsumeConstant" AddV="-50000000"/><!--精力消耗速度加成-->
+			<li Name="FatigueRecoveryConstant" AddV="50000000"/><!--精力补充加成-->
+			<li Name="NutritionConsumeConstant" AddV="-50000000"/><!--食物消耗速度加成-->
+			<li Name="NutritionRecoveryConstant" AddV="50000000"/><!--食物补充加成-->
+			<li Name="WaterConsumeConstant" AddV="-50000000"/><!--饮水消耗速度加成-->
+			<li Name="WaterRecoveryConstant" AddV="50000000"/><!--饮水补充加成-->
+			<li Name="HappyConsumeConstant" AddV="-50000000"/><!--娱乐消耗速度加成-->
+			<li Name="HappyRecoveryConstant" AddV="50000000"/><!--娱乐补充加成-->
+			<li Name="PracticeFoodConsumeConstant" AddV="-50000000"/><!--精元消耗速度加成-->
+			<li Name="PracticeFoodRecoveryConstant" AddV="50000000"/><!--精元补充加成-->
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="50000000"/><!--内门伤自然恢复力-->
+			<li Name="ComfyTMin" AddV="-50000000"/><!--最低舒适温度-->
+			<li Name="ComfyTMax" AddV="50000000"/><!--最高舒适温度-->
+			<li Name="ToleranceTMin" AddV="-50000000"/><!--最低极限温度-->
+			<li Name="ToleranceTMax" AddV="50000000"/><!--最高极限温度-->
+			<!--工作相关-->
+			<li Name="GlobalEfficiency" AddV="50000000"/><!--全局工作速度-->
+			<li Name="ButcherYieldEfficiency" AddV="50000000"/><!--屠宰技巧，皮毛肉类的产量比率-->
+			<li Name="PlantHarvestYieldEfficiency" AddV="50000000"/><!--收获技巧，农作物的产量比率。-->
+			<li Name="MiningYieldEfficiency" AddV="50000000"/><!--采掘技巧，金属的产量比率。注意只有在挖矿时才有，挖岩石时不生效。-->                                
+			<li Name="MadeQualityAddValue" AddV="50000000"/><!--制作品质加值，成品完成时的品质加值。这个加值在执行任何产物有品质值的制作任务时都会生效，例如打铁，做衣服，当然也包括做艺术品本身。-->
+			<li Name="ManufactureRealQualityPercentMin" AddV="50000000"/><!--制作品质，制作产物随机范围-->
+			<li Name="ManufactureRealQualityPercentMax" AddV="50000000"/>
+			<!--修真相关-->
+			<li Name="GodPenaltyAddV" AddV="-50000000"/><!--天谴加值-->
+			<li Name="PotentialOfBasepracticeAddValue" AddV="50000000"/><!--潜力加值，影响筑基速度。-->
+			<li Name="BasepracticeSpeedCoefficient" AddV="50000000"/><!--筑基速度加成-->
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="50000000"/><!--修炼速度加成-->
+			<li Name="MindStateBaseValue" AddV="50000000"/><!--心境的基础值-->
+			<li Name="SpeedOfMindStateCoefficient" AddV="50000000"/><!--心境稳定程度-->
+			<li Name="InspirationCoefficient" AddV="50000000"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+			<li Name="LingAbsorbSpeed" AddV="50000000"/><!--灵气吸收速度加成-->
+			<li Name="NpcLingMaxValue" AddV="50000000"/><!--灵气值-->
+			<li Name="FabaoMake_SpeedAddV" AddV="50000000"/><!--法宝炼制速度加值-->
+			<li Name="FabaoMake_SuccessRateAddV" AddV="50000000"/><!--法宝炼制成功率加值-->
+			<li Name="FabaoMake_LingInheritRateAddV" AddV="50000000"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+			<li Name="FabaoMake_QualityAddV" AddV="50000000"/><!--法宝炼制品质加值，成品品质的加值。-->
+			<li Name="FabaoMake_TwelveRateChance" AddV="50000000"/><!--神器炼成基础几率-->
+			<li Name="DanMake_SpeedAddV" AddV="50000000"/><!--丹药炼制速度-->
+			<li Name="DanMake_SuccessRate" AddV="50000000"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+			<li Name="DanMake_Yield" AddV="50000000"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+			<li Name="PracticeRateAddPFromDan" AddV="50000000"/><!--瓶颈突破概率加成系数-->
+			<li Name="WorldMapFlySpeedAddP" AddV="50000000"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+			<li Name="ExperienceNeckTimeCostCoefficient" AddV="50000000"/><!--历练型瓶颈时间放大系数，-->
+			<li Name="NeckCountdownAddV" AddV="50000000"/><!--瓶颈倒计时推迟时间。秒-->
+			<li Name="AbilityLvAddV" AddV="50000000"/><!--道行加值-->
+			<li Name="ExperienceFindSpeedAddV" AddV="50000000"/><!--历练探索速度-->
+			<!--<li Name="ExperiencePrestigeAddP"  AddV="1"/>历练声望放大系数-->
+			<!--<li Name="EsotericaNum"  AddV="1"/>秘籍数量限制-->
+			<!-- 战斗 -->
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="50000000"/><!--法宝回灵倍率-->
+			<li Name="NpcFight_BaseHitChance" AddV="50000000"/><!--战斗命中-->
+			<li Name="NpcFight_BaseDodgeChance" AddV="50000000"/><!--战斗闪避-->
+			<li Name="NpcFight_FabaoPowerAddP" AddV="50000000"/><!--法宝威力加成-->
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddV="50000000"/><!--法宝灵气恢复速度加成-->
+			<li Name="NpcFight_FabaoCoolDownAddP" AddV="-50000000"/><!--法宝攻击间隔加成-->
+			<li Name="NpcFight_FabaoMaxLingAddP" AddV="50000000"/><!--法宝灵气最大值加成-->
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="50000000"/><!--法宝击退距离加成-->
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddV="50000000"/><!--法宝飞行速度加成-->
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="50000000"/><!--法宝转向速度加成-->
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="50000000"/><!--法宝击退距离抗性-->
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="50000000"/><!--法宝拖尾长度加成-->
+			<li Name="NpcFight_SpellLingCostAddP" AddV="-50000000"/><!--术法灵气消耗加成-->
+			<li Name="NpcFight_SpellCastTimeAddP" AddV="-50000000"/><!--术法吟唱时间加成-->
+			<li Name="NpcFight_SpellPowerAddP" AddV="50000000"/><!--术法伤害加成-->
+			<li Name="NpcFight_SpellCoolDownAddP" AddV="-50000000"/><!--术法冷却时间加成-->
+			<li Name="NpcFight_ShieldConversionRate" AddV="50000000"/><!--护盾强度加值-->
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="50000000"/><!--护盾强度加成-->
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="50000000"/><!--护盾金属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="50000000"/><!--护盾木属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="50000000"/><!--护盾水属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="50000000"/><!--护盾火属性伤害抗性-->
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="50000000"/><!--护盾土属性伤害抗性-->
+		</Properties>
+		<SpecialFlags>
+			<li>FLAG_GODMODE</li>
+		</SpecialFlags>
+	</Modifier>
+
+	<Modifier Name="Gong_Nihilism_Zero" Type="Normal">
+		<DisplayName>烬灭归墟诀·无敌</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="ComfyTMin" AddV="-1000"/><!--最低舒适温度-->
+			<li Name="ComfyTMax" AddV="1000"/><!--最高舒适温度-->
+			<li Name="ToleranceTMin" AddV="-1000"/><!--最低极限温度-->
+			<li Name="ToleranceTMax" AddV="1000"/><!--最高极限温度-->
+			<li Name="IntelligenceSkillEXPConstant" AddV="50000000"/><!--学习速度-->
+			<li Name="LingAbsorbSpeed" AddV="100000000"/>
+		</Properties>
+		<EffectBind>
+			<li Path="Effect/System/Shield/ChaosShield" Bip="Dummy001" />
+		</EffectBind>
+		<SpecialFlags>
+			<li>FLAG_GODMODE</li>
+		</SpecialFlags>
+	</Modifier>
+
+</List></ModifierDefs>

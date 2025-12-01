@@ -1,0 +1,29 @@
+<PhysicalLables><List>
+	<Lable Name="Item_MiBao_Nihilism">
+		<Effects>
+			<li Kind="AttackPower" Addp="100000000"/>
+			<li Kind="LingRecover" Addp="1000"/>
+			<li Kind="MaxLing" Addp="1"/>
+			<li Kind="FlySpeed" Addp="1000"/>
+			<li Kind="RotSpeed" Addp="1000"/>
+			<li Kind="KnockBackResistance" Addv="1000"/>
+			<li Kind="KnockBackAddition" Addv="1000"/>
+			<li Kind="TailLenght" Addp="0"/>
+			<li Kind="AttackRate" Addv="-1000"/>
+		</Effects>
+	</Lable>	
+		<Lable Name="Item_Nihilism_Stone">
+		<Effects>
+			<li Kind="AttackPower" Addp="10"/>
+			<li Kind="LingRecover" Addp="10"/>
+			<li Kind="MaxLing" Addp="1"/>
+			<li Kind="FlySpeed" Addp="10"/>
+			<li Kind="RotSpeed" Addp="10"/>
+			<li Kind="KnockBackResistance" Addv="10"/>
+			<li Kind="KnockBackAddition" Addv="10"/>
+			<li Kind="TailLenght" Addp="0"/>
+			<li Kind="AttackRate" Addv="-10"/>
+		</Effects>
+	</Lable>	
+
+</List></PhysicalLables> 

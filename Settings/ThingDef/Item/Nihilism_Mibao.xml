@@ -1,0 +1,50 @@
+<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_MiBao_Nihilism" Parent="MiBaoBase">
+		<ThingName>烬灭归墟剑</ThingName>
+		<TexPath>object\Item_MiBao_Nihilism.png</TexPath>
+		<FabaoTexPath>object\Item_MiBao_Nihilism.png</FabaoTexPath>
+		<Desc>烬灭归墟诀中所传秘宝，威能极其恐怖。需烬灭归墟结晶九九八十一枚方能炼成，拥有毁天灭地之能。</Desc>
+		<ElementKind>None</ElementKind>
+		<Beauty>100</Beauty>
+		<Rate>100</Rate>
+		<Item Kind="Equipment">
+			<PhysicalLables>
+				<li>Item_MiBao_Nihilism</li>
+			</PhysicalLables>
+			<BeMade>
+				<CostItems>
+					<Item name = "Item_Nihilism_Stone" count = "81"/>
+				</CostItems>
+			</BeMade>
+			<Fabao>
+			    <ActiveCondition>
+				    <Condition eventid = "Other" des = "可激活" needcount = "0"/>
+				</ActiveCondition>
+				<SpecialAbility>
+					<Ability Kind="HitCountAddMirror" nParam1="1" nParam2="9" fParam1="8100" Desc="每攻击1次，产生9道虚拟烬灭归墟剑，持续8100秒。"/>
+					<Ability Kind="HitSameFabaoAndEffect" nParam1="1" nParam2="1" Desc="每攻击同一个法宝1次，可使其失效，持续时间与其品阶有关。"/>
+					<Ability Kind="HitAddRecovery" fParam1="1"  Desc="造成伤害的100%会补充为法宝自身的灵气。"/>
+					<Ability Kind="LastLingCostPowerUp" nParam1="1" fParam1="1" fParam2="10000"  Desc="每消耗1点灵气，伤害提高100%，最高提高1000000%。法宝补充灵气时重置。"/>
+					<Ability Kind="FlyDamageAddP" fParam1="1" Desc="飞剑每飞行1秒，基础威力就提高100%，返回后清空。"/>
+					<Ability Kind="DaohangDamageUp" fParam1="1" Desc="每次攻击基于双方道行的差造成伤害。每1点道行差提高100%的伤害。"/>
+					<Ability Kind="NotRaceDamageUp" sParam1="Human" fParam1="999" Desc="攻击异族（非人族）可以造成1000倍伤害。"/>
+					<Ability Kind="RaceEquipDamageUp" sParam1="Human" fParam1="999" Desc="人族装备可以造成1000倍伤害。"/>
+			    	<Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+					<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoPowerAddP" fParam2="1" nParam1="1" Desc="从根本上提高自身法宝威力加成100%。"/>
+					<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoMaxLingAddP" fParam2="1" nParam1="1" Desc="从根本上提高自身法宝灵气加成100%。"/>
+					<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoRepelResistanceAddV" fParam2="1" nParam1="1" Desc="从根本上提高自身法宝抗击退100%。"/>
+					<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoTurnSpeedAddP" fParam2="1" nParam1="1" Desc="从根本上提高自身法宝转弯速度100%。"/>
+					<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoLingRecoverAddP" fParam2="1" nParam1="1" Desc="从根本上提高自身法宝灵气恢复100%。"/>
+					<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoRepelDistanceAddV" fParam2="1" nParam1="1" Desc="从根本上提高自身法宝击退距离100%。"/>
+					<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoFlySpeedAddP" fParam2="1" nParam1="1" Desc="从根本上提高自身法宝飞行速度100%。"/>
+				</SpecialAbility>
+			</Fabao>
+			<UseLua>GameMain:GetMod('_FabaoHelper'):FeedSelf()</UseLua>
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+		</Element>
+	</ThingDef>
+
+	
+</List></ThingDefs>

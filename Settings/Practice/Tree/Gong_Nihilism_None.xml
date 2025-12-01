@@ -1,0 +1,394 @@
+﻿<SkillTree><List>	
+
+	<Node Name="Gong_Nihilism_None_a0" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Magic_KSS</Esoterica>
+		<DisplayName>控神术</DisplayName>
+		<Level>Qi</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_a5" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_c1</Esoterica>
+		<DisplayName>烬灭·炼气</DisplayName>
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_a8" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_b1</Esoterica>
+		<DisplayName>归墟·炼气</DisplayName>
+		<Level>Qi</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_b0" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Magic_SMJ</Esoterica>
+		<DisplayName>噬灭诀</DisplayName>
+		<Level>Dan1</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_a0</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_b5" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_c2</Esoterica>
+		<DisplayName>烬灭·结丹</DisplayName>
+		<Level>Dan1</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_a5</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_Nihilism_None_b8" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_b2</Esoterica>
+		<DisplayName>归墟·结丹</DisplayName>
+		<Level>Dan1</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_a8</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_c0" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Magic_SHS</Esoterica>
+		<DisplayName>搜魂术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_b0</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_c1" Gong="Gong_Nihilism_None">
+		<Level>Dan2</Level>
+		<Index>1</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_c2" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_GodHealthSkill</Esoterica>
+		<DisplayName>归墟还元</DisplayName>
+		<Level>Dan2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_c0</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_c4" Gong="Gong_Nihilism_None">
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,1,1,0,1,0,2,0</Line>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_c5" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_c3</Esoterica>
+		<DisplayName>烬灭·金丹</DisplayName>
+		<Level>Dan2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_b5</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_c6" Gong="Gong_Nihilism_None">
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>0,0,1,1,1,0,2,0</Line>
+	</Node>
+	
+	<Node Name="Gong_Nihilism_None_c8" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_b3</Esoterica>
+		<DisplayName>归墟·金丹</DisplayName>
+		<Level>Dan2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_b8</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_d0" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Magic_CLZ</Esoterica>
+		<DisplayName>创灵咒</DisplayName>
+		<Level>God</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_c0</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_d2" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_GodSheildSkill</Esoterica>
+		<DisplayName>烬灭之盾</DisplayName>
+		<Level>God</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_c2</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_d4" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_a1</Esoterica>
+		<DisplayName>寰宇符册</DisplayName>
+		<Level>God</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_c5</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_d6" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_a2</Esoterica>
+		<DisplayName>寰宇丹方</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_c5</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_d5" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_c4</Esoterica>
+		<DisplayName>烬灭·元神</DisplayName>
+		<Level>God</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_c5</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_d8" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_b4</Esoterica>
+		<DisplayName>归墟·元神</DisplayName>
+		<Level>God</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_c8</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_d9" Gong="Gong_Nihilism_None">
+		<Level>God</Level>
+		<Index>9</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_d10" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_a3</Esoterica>
+		<DisplayName>寰宇秘宝</DisplayName>
+		<Level>God</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_d8</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_e0" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Magic_ZTB</Esoterica>
+		<DisplayName>遮天变</DisplayName>
+		<Level>God2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>Gong_Nihilism_None_e0_1</li>
+		</Layers>
+		<PreUnit>
+			<li>Gong_Nihilism_None_d0</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_e0_1" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Magic_GHJ</Esoterica>
+		<DisplayName>归魂诀</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>Gong_Nihilism_None_e0</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_e2" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_GodDamageSkill</Esoterica>
+		<DisplayName>烬灭归墟</DisplayName>
+		<Level>God2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_d2</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_e4" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_GodSpell</Esoterica>
+		<DisplayName>烬灭神符</DisplayName>
+		<Level>God2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_d4</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="Gong_Nihilism_None_e5" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_c5</Esoterica>
+		<DisplayName>烬灭·真仙</DisplayName>
+		<Level>God2</Level>
+		<Index>5</Index>
+		<Layers>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_d5</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_Nihilism_None_e6" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_GodDan</Esoterica>
+		<DisplayName>烬灭神丹</DisplayName>
+		<Level>God2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_d6</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_Nihilism_None_e8" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_Esoterica_b5</Esoterica>
+		<DisplayName>归墟·真仙</DisplayName>
+		<Level>God2</Level>
+		<Index>8</Index>
+		<Layers>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_d8</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_Nihilism_None_e10" Gong="Gong_Nihilism_None">
+		<Esoterica>GongNihilism_GodFabao</Esoterica>
+		<DisplayName>烬灭神器</DisplayName>
+		<Level>God2</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>Gong_Nihilism_None_d10</li>
+		</PreUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+</List></SkillTree> 

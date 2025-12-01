@@ -1,0 +1,93 @@
+﻿<Experiences><List>
+
+	<Experience Name="100000001">
+	    <DisplayName>烬灭归墟</DisplayName>
+	    <Desc>烬灭归墟之力，烬灭归墟之能，令人着迷而又让人感到无力。</Desc>
+	    <Point>5</Point>
+	    <Hide>1</Hide>
+		<Equips>
+			<li Name= "Item_Nihilism_Clothes" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+			<li Name= "Item_Nihilism_Trousers" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+			<li Name= "Nihilism_Sword" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+		</Equips>
+	    <Gongs>
+			<li>Gong_12_None</li>
+			<li>Gong_13_None</li>
+			<li>Gong_Nihilism_None</li>
+	    </Gongs>
+		<Items>
+			<li Name= "Item_Nihilism_Gone" Count="1"/>
+			<li Name= "Item_MiBao_Nihilism" Count="6"/>
+		</Items>
+		<NpcSlot>-2</NpcSlot>
+  	</Experience>
+
+	<Experience Name="100000002">
+		<DisplayName>灵魂栈主</DisplayName>
+		<Desc>灵魂客栈的栈主，但不知道为什么他的身体……</Desc>
+		<Point>5</Point>
+		<Hide>1</Hide>
+		<Equips>
+			<li Name= "Item_Nihilism_Clothes" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+			<li Name= "Item_Nihilism_Trousers" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+			<li Name= "Nihilism_Sword" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+		</Equips>
+		<Gongs>
+			<li>Gong_12_None</li>
+			<li>Gong_13_None</li>
+			<li>Gong_Nihilism_None</li>
+		</Gongs>
+		<Items>
+			<li Name= "Item_Nihilism_Gone" Count="1"/>
+			<li Name= "Item_MiBao_Nihilism" Count="6"/>
+			<li Name= "Item_CopperBlock1" Count="1000000"/>
+			<li Name= "Item_SilverBlock1" Count="1000000"/>
+			<li Name= "Item_StarEssenceBlock" Count="1000000"/>
+			<li Name= "Item_SkyStoneBlock" Count="1000000"/>
+			<li Name= "Item_ParasolWoodBlock" Count="1000000"/>
+			<li Name= "Item_LingCrystalBlock" Count="1000000"/>
+			<li Name= "Item_StarEssence" Count="1000000"/>
+			<li Name= "Item_SkyStone" Count="1000000"/>
+			<li Name= "Item_LingCrystal" Count="1000000"/>
+			<li Name= "Item_ParasolWood" Count="1000000"/>
+		</Items>
+		<NpcSlot>15</NpcSlot>
+	</Experience>
+	
+	<Experience Name="100000003">
+		<DisplayName>逍遥书生</DisplayName>
+		<Desc>灵魂客栈的一名住客，以逍遥闻名……</Desc>
+		<Point>-5</Point>
+		<Hide>1</Hide>
+		<Gongs>
+			<li>Gong_12_None</li>
+			<li>Gong_13_None</li>
+			<li>Gong_Nihilism_None</li>
+		</Gongs>
+		<Equips>
+			<li Name= "Item_Nihilism_Clothes" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+			<li Name= "Item_Nihilism_Trousers" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+			<li Name= "Nihilism_Sword" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+		</Equips>
+		<NpcSlot>0</NpcSlot>
+	</Experience>
+
+	<Experience Name="100000004">
+		<DisplayName>客栈小二</DisplayName>
+		<Desc>灵魂客栈的客栈小二，因为栈主身体不行，所以承包了整个客栈的活……</Desc>
+		<Point>-5</Point>
+		<Hide>1</Hide>
+		<Gongs>
+			<li>Gong_12_None</li>
+			<li>Gong_13_None</li>
+			<li>Gong_Nihilism_None</li>
+		</Gongs>
+		<Equips>
+			<li Name= "Item_Nihilism_Clothes" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+			<li Name= "Item_Nihilism_Trousers" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+			<li Name= "Nihilism_Sword" Stuff="Item_Other_Nihilism" Quality="100" Beauty="100" Rate="100"/>
+		</Equips>
+		<NpcSlot>0</NpcSlot>
+	</Experience>
+
+</List></Experiences>

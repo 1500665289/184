@@ -1,0 +1,165 @@
+﻿<Gongs><List>
+	<Gong Name="Body_Nihilism_Gong">
+		<DisplayName>虚无古道体</DisplayName>
+		<Desc>自虚无诞生而来的炼体之法，继承万族之秘体，可使修行者肉身成圣，破碎虚空。然内经神尊改造，人族修行者修行可获无上秘体，横行世间。</Desc>
+		<SelectDesc>踏上体修之路意味着与精气神三者彻底合一，与灵气绝缘，无法使用任何玄妙之物，从此行走天地只凭肉身，确定要走上这条路么？</SelectDesc>
+		<FiveBaseNeed>10,10,10,10,10</FiveBaseNeed>
+		<ElementKind>None</ElementKind>
+		<GongKind>Body</GongKind>
+		<Hide>3</Hide>
+		<SuperParts>
+			<li>SuperPart_SuperHuman_1</li>
+			<li>SuperPart_SuperHuman_2</li>
+			<li>SuperPart_SuperHuman_3</li>
+			<li>SuperPart_God_1</li>
+			<li>SuperPart_God_2</li>
+			<li>SuperPart_Gong_1_1</li>
+			<li>SuperPart_Gong_1_1_1</li>
+			<li>SuperPart_Gong_2_4</li>
+			<li>SuperPart_Gong_2_4_1</li>
+			
+		</SuperParts>		
+		<QuenchingMethods>
+			<li>GLBPQuenchingMethods_1</li>
+			<li>GLBPQuenchingMethods_ReQuenching</li>
+		</QuenchingMethods>
+		<Magic>
+			<li>Magic_Body_Banyunqixue</li>
+		</Magic>
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>淬体期</DisplayName>
+				<Desc></Desc>
+				<Value>50</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>纳息</DisplayName>
+						<Desc></Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Nihilism_Gong_Body</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>血肉新生</DisplayName>
+						<Desc></Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Body_1</AddModifier>
+						
+						<SuperParts>
+							<li>SuperPart_Gong_1_2</li>
+							<li>SuperPart_Gong_1_9</li>
+							<li>SuperPart_Gong_2_1</li>
+							<li>SuperPart_Gong_2_1_1</li>
+							<li>SuperPart_Gong_3_1</li>
+							<li>SuperPart_Gong_5_1</li>
+							<li>SuperPart_Gong_5_1_1</li>
+						</SuperParts>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>洗髓期</DisplayName>
+				<Desc></Desc>
+				<Value>50</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>纳息</DisplayName>
+						<Desc></Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Nihilism_Gong_Body</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>洗髓换骨</DisplayName>
+						<Desc></Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Body_2</AddModifier>
+						
+						<SuperParts>
+							<li>SuperPart_Gong_1_3</li>
+							<li>SuperPart_Gong_1_10</li>
+							<li>SuperPart_Gong_1_11</li>
+							<li>SuperPart_Gong_1_11_1</li>
+							<li>SuperPart_Gong_2_2</li>
+							<li>SuperPart_Gong_2_2_1</li>
+							<li>SuperPart_Gong_2_5</li>
+							<li>SuperPart_Gong_2_11</li>
+							<li>SuperPart_Gong_3_2</li>
+							<li>SuperPart_Gong_3_5</li>
+							<li>SuperPart_Gong_3_7</li>
+							<li>SuperPart_Gong_3_8</li>
+							<li>SuperPart_Gong_3_11</li>
+							<li>SuperPart_Gong_5_4</li>
+							<li>SuperPart_Gong_5_5</li>
+							<li>SuperPart_Gong_5_7</li>
+							<li>SuperPart_Gong_5_11</li>
+						</SuperParts>
+					</Neck>
+				</Necks>
+			</Stage>				
+		
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>脱胎期</DisplayName>
+				<Desc></Desc>
+				<Value>100</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>纳息</DisplayName>
+						<Desc></Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Nihilism_Gong_Body</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>内外合一</DisplayName>
+						<Desc></Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Body_3</AddModifier>
+						
+						<SuperParts>
+							<li>SuperPart_Gong_1_4</li>
+							<li>SuperPart_Gong_1_5</li>
+							<li>SuperPart_Gong_1_6</li>
+							<li>SuperPart_Gong_1_7</li>
+							<li>SuperPart_Gong_1_8</li>
+							<li>SuperPart_Gong_2_3</li>
+							<li>SuperPart_Gong_2_6</li>
+							<li>SuperPart_Gong_2_7</li>
+							<li>SuperPart_Gong_2_8</li>
+							<li>SuperPart_Gong_2_9</li>
+							<li>SuperPart_Gong_2_10</li>
+							<li>SuperPart_Gong_3_3</li>
+							<li>SuperPart_Gong_3_4</li>
+							<li>SuperPart_Gong_3_6</li>
+							<li>SuperPart_Gong_3_9</li>
+							<li>SuperPart_Gong_3_10</li>
+							<li>SuperPart_Gong_3_12</li>
+							<li>SuperPart_Gong_5_2</li>
+							<li>SuperPart_Gong_5_3</li>
+							<li>SuperPart_Gong_5_6</li>
+							<li>SuperPart_Gong_5_8</li>
+							<li>SuperPart_Gong_5_9</li>
+							<li>SuperPart_Gong_5_10</li>
+						</SuperParts>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage4" Level="12">
+				<DisplayName>混元期</DisplayName>
+				<Desc></Desc>
+				<Value>5000000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Die">
+						<DisplayName>天道枷锁</DisplayName>
+						<Desc>天之所缺，无以承其重。</Desc>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

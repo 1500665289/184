@@ -1,0 +1,240 @@
+﻿<FeatureDefs><List>
+	
+	<Feature Name="Nihilism_Bron" Type="Backstory">
+		<DisplayName>烬灭之主</DisplayName>
+		<Desc>其为烬灭之主，是所有修仙者的最终幻想。</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<GiveFavours>
+				<li>Loyal</li>
+				<li>DongShiZhang</li>
+				<li>HaoShuang</li>
+				<li>BeReceived</li>
+			</GiveFavours>
+			<Skills>
+				<li Name="Fight" Level="Infinity"/>
+				<li Name="Qi" Level="Infinity"/>
+				<li Name="Art" Level="Infinity"/>
+				<li Name="SocialContact" Level="Infinity"/>
+				<li Name="Medicine" Level="Infinity"/>
+				<li Name="Cooking" Level="Infinity"/>
+				<li Name="Building" Level="Infinity"/>
+				<li Name="Farming" Level="Infinity"/>
+				<li Name="Mining" Level="Infinity"/>
+				<li Name="Manual" Level="Infinity"/>
+				<li Name="Fabao" Level="Infinity"/>
+				<li Name="FightSkill" Level="Infinity"/>
+				<li Name="Barrier" Level="Infinity"/>
+				<li Name="DanQi" Level="Infinity"/>
+				<li Name="DouFa" Level="Infinity"/>
+				<li Name="Zhen" Level="Infinity"/>
+			</Skills>
+			<Properties>
+				<li Name="MoveSpeed" AddP="Infinity"/>
+				<li Name="WorldMapFlySpeedAddP" AddV="Infinity"/>
+				<li Name="VisionRadius" AddP="Infinity"/>
+				<li Name="CleanSpeed" AddP="Infinity"/>
+				<li Name="MaxAge" AddV="Infinity"/>
+				<li Name="ToleranceTMin" AddV="-Infinity"/>
+				<li Name="ToleranceTMax" AddV="Infinity"/>
+				<li Name="SpeedOfMindStateCoefficient" AddP="-Infinity"/>
+				<li Name="NpcFight_BaseHitChance" AddV="Infinity"/>
+				<li Name="NpcFight_BaseDodgeChance" AddV="Infinity"/>
+				<li Name="PracticeRateAddPFromDan" AddP="Infinity"/>
+				<li Name="InspirationCoefficient" AddP="Infinity"/>
+				<li Name="GlobalEfficiency" AddP="Infinity"/>
+				<li Name="IntelligenceSkillEXPConstant" AddP="Infinity"/>
+				<li Name="FatigueConsumeConstant" AddV="-Infinity"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="Infinity"/>
+				<li Name="GodPenaltyAddV" AddV="-Infinity"/>
+				<li Name="NpcLingMaxValue" BAddV="Infinity"/>
+				<li Name="NpcLingMaxValue" BAddP="Infinity"/>
+				<li Name="MindStateBaseValue" AddV="Infinity"/>
+				<li Name="BasepracticeSpeedCoefficient" AddP="Infinity"/>
+				<li Name="TreatmentExpectQuality" AddP="Infinity"/>
+				<li Name="TreatSuccessChance" AddP="Infinity"/>
+				<li Name="CookingSuccessChance" AddP="Infinity"/>
+				<li Name="ConstructSuccessChance" AddP="Infinity"/>
+				<li Name="MadeQualityAddValue" AddP="Infinity"/>
+				<li Name="ManufactureExpectQuality" AddP="Infinity"/>
+				<li Name="DisasterFightingSuccessChance" AddP="Infinity"/>
+				<li Name="SpeedOfMindStateCoefficient" AddP="Infinity"/>
+				<li Name="EmotionAmplificationFactor" AddP="Infinity"/>
+				<li Name="LingAbsorbSpeed" AddP="Infinity"/>
+				<li Name="SocialContactBaseSuccess" AddP="Infinity"/>
+				<li Name="NpcFight_SpellPowerAddP" BAddP="Infinity"/>
+				<li Name="NpcFight_ShieldConversionRate" BAddP="Infinity"/>
+				<li Name="NpcFight_FabaoPowerAddP" BAddV="Infinity"/>
+			</Properties>
+			<SpecialFlags>
+				<li>FLAG_GODMODE</li>
+			</SpecialFlags>
+		</ModifierDef>
+	</Feature>
+
+	<Feature Name="Nihilism_Adult" Type="Backstory">
+		<DisplayName>烬灭之力</DisplayName>
+		<Desc>烬灭之力，无人可挡。</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<li Name="Fight" Level="Infinity"/>
+				<li Name="Qi" Level="Infinity"/>
+				<li Name="SocialContact" Level="Infinity"/>
+				<li Name="Art" Level="Infinity"/>
+				<li Name="Medicine" Level="Infinity"/>
+				<li Name="Cooking" Level="Infinity"/>
+				<li Name="Building" Level="Infinity"/>
+				<li Name="Farming" Level="Infinity"/>
+				<li Name="Mining" Level="Infinity"/>
+				<li Name="Manual" Level="Infinity"/>
+				<li Name="Fabao" Level="Infinity"/>
+				<li Name="FightSkill" Level="Infinity"/>
+				<li Name="Barrier" Level="Infinity"/>
+				<li Name="DanQi" Level="Infinity"/>
+				<li Name="DouFa" Level="Infinity"/>
+				<li Name="Zhen" Level="Infinity"/>
+			</Skills>
+		</ModifierDef>
+	</Feature>
+
+	<Feature Name="Nihilism_Special" Type="Backstory">
+		<DisplayName>归墟烬灭</DisplayName>
+		<Desc>此人拥有归墟烬灭之能，是宛若救世之主的存在。</Desc>
+		<HideInUI>1</HideInUI>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<GiveFavours>
+				<li>Loyal</li>
+				<li>DongShiZhang</li>
+				<li>HaoShuang</li>
+				<li>BeReceived</li>
+			</GiveFavours>
+			<Skills>
+			<!-- 人物技能 -->
+				<li Name="DouFa" Level="Infinity"/><!-- 斗法 -->
+				<li Name="DanQi" Level="Infinity"/><!-- 丹器 -->
+				<li Name="Fabao" Level="Infinity"/><!-- 法宝 -->
+				<li Name="FightSkill" Level="Infinity"/><!-- 术法 -->
+				<li Name="Barrier" Level="Infinity"/><!-- 护体 -->
+				<li Name="Fight" Level="Infinity"/><!-- 御物 -->
+				<li Name="Qi" Level="Infinity"/><!-- 气感 -->
+				<li Name="SocialContact" Level="Infinity"/><!-- 社交 -->
+				<li Name="Medicine" Level="Infinity"/><!-- 岐黄 -->
+				<li Name="Cooking" Level="Infinity"/><!-- 烹饪 -->
+				<li Name="Building" Level="Infinity"/><!-- 建筑 -->
+				<li Name="Farming" Level="Infinity"/><!-- 农事 -->
+				<li Name="Mining" Level="Infinity"/><!-- 采掘 -->
+				<li Name="Art" Level="Infinity"/><!-- 巧匠 -->
+				<li Name="Manual" Level="Infinity"/><!-- 制造 -->
+				<li Name="Zhen" Level="Infinity"/><!-- 阵法 -->
+				<li Name="DouFa" LevelOver="Infinity"/><!-- 斗法 -->
+				<li Name="DanQi" LevelOver="Infinity"/><!-- 丹器 -->
+				<li Name="Fabao" LevelOver="Infinity"/><!-- 法宝 -->
+				<li Name="FightSkill" LevelOver="Infinity"/><!-- 术法 -->
+				<li Name="Barrier" LevelOver="Infinity"/><!-- 护体 -->
+				<li Name="Fight" LevelOver="Infinity"/><!-- 御物 -->
+				<li Name="Qi" LevelOver="Infinity"/><!-- 气感 -->
+				<li Name="SocialContact" LevelOver="Infinity"/><!-- 社交 -->
+				<li Name="Medicine" LevelOver="Infinity"/><!-- 岐黄 -->
+				<li Name="Cooking" LevelOver="Infinity"/><!-- 烹饪 -->
+				<li Name="Building" LevelOver="Infinity"/><!-- 建筑 -->
+				<li Name="Farming" LevelOver="Infinity"/><!-- 农事 -->
+				<li Name="Mining" LevelOver="Infinity"/><!-- 采掘 -->
+				<li Name="Art" LevelOver="Infinity"/><!-- 巧匠 -->
+				<li Name="Manual" LevelOver="Infinity"/><!-- 制造 -->
+				<li Name="Zhen" LevelOver="Infinity"/><!-- 阵法 -->
+			</Skills>
+			<Properties>
+				<!--属性相关-->
+				<li Name="MaxAge" AddV="Infinity"/><!--寿元-->
+				<li Name="MaxHp" AddV="Infinity"/>
+				<li Name="BaseEmotionAddV" AddV="Infinity"/><!--心情基础值-->
+				<li Name="IntelligenceSkillEXPConstant" AddV="Infinity"/><!--学习速度-->
+				<li Name="VisionRadius" AddV="Infinity"/><!--感知范围-->
+				<li Name="MoveSpeed" AddV="Infinity"/><!--移动速度-->
+				<li Name="RecoveryPower" AddV="Infinity"/><!--自然恢复力-->
+				<li Name="PainTolerance" AddV="Infinity"/><!--疼痛极限-->
+				<li Name="NightmareHappenPercent" AddV="-Infinity" /><!--噩梦发生几率-->
+				<li Name="NiceDreamHappenPercent" AddV="Infinity"/><!--美梦发生几率-->
+				<li Name="FatigueConsumeConstant" AddV="-Infinity"/><!--精力消耗速度加成-->
+				<li Name="FatigueRecoveryConstant" AddV="Infinity"/><!--精力补充加成-->
+				<li Name="NutritionConsumeConstant" AddV="-Infinity"/><!--食物消耗速度加成-->
+				<li Name="NutritionRecoveryConstant" AddV="Infinity"/><!--食物补充加成-->
+				<li Name="WaterConsumeConstant" AddV="-Infinity"/><!--饮水消耗速度加成-->
+				<li Name="WaterRecoveryConstant" AddV="Infinity"/><!--饮水补充加成-->
+				<li Name="HappyConsumeConstant" AddV="-Infinity"/><!--娱乐消耗速度加成-->
+				<li Name="HappyRecoveryConstant" AddV="Infinity"/><!--娱乐补充加成-->
+				<li Name="PracticeFoodConsumeConstant" AddV="-Infinity"/><!--精元消耗速度加成-->
+				<li Name="PracticeFoodRecoveryConstant" AddV="Infinity"/><!--精元补充加成-->
+				<li Name="MagicDamageRecoveryPowerAddV" AddV="Infinity"/><!--内门伤自然恢复力-->
+				<li Name="ComfyTMin" AddV="-Infinity"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="Infinity"/><!--最高舒适温度-->
+				<li Name="ToleranceTMin" AddV="-Infinity" /><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="Infinity"/><!--最高极限温度-->
+				<!--工作相关-->
+				<li Name="GlobalEfficiency" AddV="Infinity"/><!--全局工作速度-->
+				<li Name="ButcherYieldEfficiency" AddV="Infinity"/><!--屠宰技巧，皮毛肉类的产量比率-->
+				<li Name="PlantHarvestYieldEfficiency" AddV="Infinity"/><!--收获技巧，农作物的产量比率。-->
+				<li Name="MiningYieldEfficiency" AddV="Infinity"/><!--采掘技巧，金属的产量比率。注意只有在挖矿时才有，挖岩石时不生效。-->                                
+				<li Name="MadeQualityAddValue" AddV="Infinity"/><!--制作品质加值，成品完成时的品质加值。这个加值在执行任何产物有品质值的制作任务时都会生效，例如打铁，做衣服，当然也包括做艺术品本身。-->
+				<li Name="ManufactureRealQualityPercentMin" AddV="Infinity"/><!--制作品质，制作产物随机范围-->
+				<li Name="ManufactureRealQualityPercentMax" AddV="Infinity"/>
+				<!--修真相关-->
+				<li Name="GodPenaltyAddV" AddV="-Infinity"/><!--天谴加值-->
+				<li Name="PotentialOfBasepracticeAddValue" AddV="Infinity"/><!--潜力加值，影响筑基速度。-->
+				<li Name="BasepracticeSpeedCoefficient" AddV="Infinity"/><!--筑基速度加成-->
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="Infinity"/><!--修炼速度加成-->
+				<li Name="MindStateBaseValue" AddV="Infinity"/><!--心境的基础值-->
+				<li Name="SpeedOfMindStateCoefficient" AddV="Infinity"/><!--心境稳定程度-->
+				<li Name="InspirationCoefficient" AddV="Infinity"/><!--领悟悟性倍率，悟性越高的人越容易在生活中发生领悟。-->
+				<li Name="LingAbsorbSpeed" AddV="Infinity"/><!--灵气吸收速度加成-->
+				<li Name="NpcLingMaxValue" AddV="Infinity"/><!--灵气值-->
+				<li Name="FabaoMake_SpeedAddV" AddV="Infinity"/><!--法宝炼制速度加值-->
+				<li Name="FabaoMake_SuccessRateAddV" AddV="Infinity"/><!--法宝炼制成功率加值-->
+				<li Name="FabaoMake_LingInheritRateAddV" AddV="Infinity"/><!--法宝炼制品阶加成，原材料灵气对法宝品阶加成的幅度。-->
+				<li Name="FabaoMake_QualityAddV" AddV="Infinity"/><!--法宝炼制品质加值，成品品质的加值。-->
+				<li Name="FabaoMake_TwelveRateChance" AddV="Infinity"/><!--神器炼成基础几率-->
+				<li Name="DanMake_SpeedAddV" AddV="Infinity"/><!--丹药炼制速度-->
+				<li Name="DanMake_SuccessRate" AddV="Infinity"/><!--炼丹技能炼制成功率，炼丹技能带来的成功率。-->
+				<li Name="DanMake_Yield" AddV="Infinity"/><!--炼丹技能炼制产量加成，炼丹技能带来的产量加成。-->
+				<li Name="PracticeRateAddPFromDan" AddV="Infinity"/><!--瓶颈突破概率加成系数-->
+				<li Name="WorldMapFlySpeedAddP" AddV="Infinity"/><!--历练飞行速度，下山历练赶路时，御剑飞行的速度加成。-->
+				<li Name="ExperienceNeckTimeCostCoefficient" AddV="Infinity"/><!--历练型瓶颈时间放大系数，-->
+				<li Name="NeckCountdownAddV" AddV="Infinity"/><!--瓶颈倒计时推迟时间。秒-->
+				<li Name="AbilityLvAddV" AddV="Infinity" /><!--道行加值-->
+				<li Name="ExperienceFindSpeedAddV" AddV="Infinity"/><!--历练探索速度-->
+				<!--<li Name="ExperiencePrestigeAddP" AddV="1"/>历练声望放大系数-->
+				<!--<li Name="EsotericaNum" AddV="1"/>秘籍数量限制-->
+				<!-- 战斗 -->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="Infinity"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_BaseHitChance" AddV="Infinity"/><!--战斗命中-->
+				<li Name="NpcFight_BaseDodgeChance" AddV="Infinity"/><!--战斗闪避-->
+				<li Name="NpcFight_FabaoPowerAddP" AddV="Infinity"/><!--法宝威力加成-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddV="Infinity"/><!--法宝灵气恢复速度加成-->
+				<li Name="NpcFight_FabaoCoolDownAddP" AddV="-Infinity"/><!--法宝攻击间隔加成-->
+				<li Name="NpcFight_FabaoMaxLingAddP" AddV="Infinity"/><!--法宝灵气最大值加成-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="Infinity"/><!--法宝击退距离加成-->
+				<li Name="NpcFight_FabaoFlySpeedAddP" AddV="Infinity"/><!--法宝飞行速度加成-->
+				<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="Infinity"/><!--法宝转向速度加成-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="Infinity"/><!--法宝击退距离抗性-->
+				<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="Infinity"/><!--法宝拖尾长度加成-->
+				<li Name="NpcFight_SpellLingCostAddP" AddV="-Infinity"/><!--术法灵气消耗加成-->
+				<li Name="NpcFight_SpellCastTimeAddP" AddV="-Infinity"/><!--术法吟唱时间加成-->
+				<li Name="NpcFight_SpellPowerAddP" AddV="Infinity"/><!--术法伤害加成-->
+				<li Name="NpcFight_SpellCoolDownAddP" AddV="-Infinity"/><!--术法冷却时间加成-->
+				<li Name="NpcFight_ShieldConversionRate" AddV="Infinity"/><!--护盾强度加值-->
+				<li Name="NpcFight_ShieldConversionRateAddP" AddV="Infinity"/><!--护盾强度加成-->
+				<li Name="NpcFight_FabaoNum" AddV="5"/><!--法宝数量-->
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="Infinity"/><!--护盾金属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="Infinity"/><!--护盾木属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="Infinity"/><!--护盾水属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="Infinity"/><!--护盾火属性伤害抗性-->
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="Infinity"/><!--护盾土属性伤害抗性-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+
+</List></FeatureDefs>

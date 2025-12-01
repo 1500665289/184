@@ -1,0 +1,401 @@
+﻿<Stories><List>
+	<Story Name="Nihilism_City_Base"  Parent="BaseFillingStory">
+		<DisplayName>虚无古城</DisplayName>
+		<Desc>[NAME]来到了这里，城内异常繁华，[IT]决定去……</Desc>
+		<Selections>
+			<li>
+				<Display>光阴殿提升修行</Display>
+				<RuleType>XiuLian</RuleType>
+				<OKResult>
+					<![CDATA[
+					me:AddMsg(XT("[NAME]觉得需要提升自己的修为，于是前往光阴圣地修炼去了。"));
+					local nR = me:RandomInt(1,16)
+					if me:CheckFeature("Nihilism_SoulsMasterBorn") == true then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_Nihilism_None");
+					elseif me:GetGongName() == "Body_Nihilism_Gong" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Body_Nihilism_Gong");
+					elseif me:GetGongName() == "Gong_Nihilism_None1" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_Nihilism_None1");
+					elseif me:GetGongName() == "Gong_Nihilism201_None1" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_Nihilism201_None1");
+					elseif me:GetGongName() == "Gong_Nihilism201_None2" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_Nihilism201_None2");
+					elseif me:GetGongName() == "Gong_1_Shui" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_1_Shui");
+					elseif me:GetGongName() == "Gong_2_Mu" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_2_Mu");
+					elseif me:GetGongName() == "Gong_3_Jin" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_3_Jin");
+					elseif me:GetGongName() == "Gong_4_None" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_4_None");
+					elseif me:GetGongName() == "Gong_5_Tu" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_5_Tu");
+					elseif me:GetGongName() == "Gong_6_Huo" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_6_Huo");
+					elseif me:GetGongName() == "Gong_7_Huo" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_7_Huo");
+					elseif me:GetGongName() == "Gong_8_Jin" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_8_Jin");
+					elseif me:GetGongName() == "Gong_9_Mu" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_9_Mu");
+					elseif me:GetGongName() == "Gong_10_Huo" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_10_Huo");
+					elseif me:GetGongName() == "Gong_11_Tu" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_11_Tu");
+					elseif me:GetGongName() == "Gong_12_None" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_12_None");
+					elseif me:GetGongName() == "Gong_13_None" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_13_None");
+					elseif me:GetGongName() == "Body_Gong_1" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Body_Gong_1");
+					elseif me:GetGongName() == "Body_Gong_2" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Body_Gong_2");
+					elseif me:GetGongName() == "Body_Gong_3" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Body_Gong_3");
+					elseif me:GetGongName() == "Body_Gong_5" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Body_Gong_5");
+					elseif me:GetGongName() == "God_Gong_1" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("God_Gong_1");
+					elseif me:GetGongName() == "God_Gong_2" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("God_Gong_2");
+					elseif me:GetGongName() == "God_Gong_3" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("God_Gong_3");
+					elseif me:GetGongName() == "Gong_14_NoneHM" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_14_NoneHM");
+					elseif me:GetGongName() == "Gong_15_NoneFH" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_15_NoneFH");
+					elseif me:GetGongName() == "Gong_16_NoneCL" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_16_NoneCL");
+					elseif me:GetGongName() == "Body_Gong_TaiGST" then 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Body_Gong_TaiGST");
+					else 
+						me:AddMsg(XT("特殊灵气随着功法地运转慢慢化为一股力量融入[NAME]体中。"));
+						me:AddModifier("Gong_Other");
+					end;
+					if 
+						me:CheckFeature("Nihilism_Bron") == true or
+						me:CheckFeature("Nihilism_SoulsMasterBorn") == true then 
+						me:AddModifier("Gong_Nihilism_None");
+					elseif 
+						me:CheckFeature("100000003") == true or
+						me:CheckFeature("200000001") == true or
+						me:CheckFeature("Nihilism_TianMingZhe") == true then 
+						if nR == 1 then
+							if (me:GetSkillLevel("DouFa")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的斗法突破了。"));me:AddModifier("Skills_Base_1");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行斗法的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 2 then
+							if (me:GetSkillLevel("DanQi")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的丹器突破了。"));me:AddModifier("Skills_Base_2");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行丹器的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 3 then
+							if (me:GetSkillLevel("Fabao")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的御器突破了。"));me:AddModifier("Skills_Base_3");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行御器的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 4 then
+							if (me:GetSkillLevel("FightSkill")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的术法突破了。"));me:AddModifier("Skills_Base_4");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行术法的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 5 then
+							if (me:GetSkillLevel("Barrier")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的护体突破了。"));me:AddModifier("Skills_Base_5");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行护体的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 6 then
+							if (me:GetSkillLevel("Fight")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的战斗突破了。"));me:AddModifier("Skills_Base_6");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行战斗的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 7 then
+							if (me:GetSkillLevel("Qi")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的气感突破了。"));me:AddModifier("Skills_Base_7");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行气感的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 8 then
+							if (me:GetSkillLevel("SocialContact")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的处事突破了。"));me:AddModifier("Skills_Base_8");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行处事的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 9 then
+							if (me:GetSkillLevel("Medicine")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的炼丹突破了。"));me:AddModifier("Skills_Base_9");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行炼丹的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 10 then
+							if (me:GetSkillLevel("Cooking")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的烹饪突破了。"));me:AddModifier("Skills_Base_10");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行烹饪的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 11 then
+							if (me:GetSkillLevel("Building")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的版筑突破了。"));me:AddModifier("Skills_Base_11");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行版筑的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+							elseif nR == 12 then
+							if (me:GetSkillLevel("Farming")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的农事突破了。"));me:AddModifier("Skills_Base_12");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行农事的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 13 then
+							if (me:GetSkillLevel("Mining")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的金石突破了。"));me:AddModifier("Skills_Base_13");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行金石的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 14 then
+							if (me:GetSkillLevel("Art")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的雅艺突破了。"));me:AddModifier("Skills_Base_14");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行雅艺的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 15 then
+							if (me:GetSkillLevel("Manual")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的炼器突破了。"));me:AddModifier("Skills_Base_15");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行炼器的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						elseif nR == 16 then
+							if (me:GetSkillLevel("Zhen")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 5 + 24 + me:GetAge() * 1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的阵法突破了。"));me:AddModifier("Skills_Base_16");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行阵法的突破了。"));me:AddModifier("Skills_shouyuan_1");
+							end
+						end
+					elseif 
+						( me:GetLuck()) >= 5 and 
+						( me:GetPhysique()) >= 5 and 
+						( me:GetIntelligence()) >= 5 and 
+						( me:GetPerception()) >= 5 and 
+						( me:GetCharisma()) >= 5 then 
+						if nR == 1 then
+							if (me:GetSkillLevel("DouFa")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge()  + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的斗法突破了。"));me:AddModifier("Skills_Base_1");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行斗法的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 2 then
+							if (me:GetSkillLevel("DanQi")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的丹器突破了。"));me:AddModifier("Skills_Base_2");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行丹器的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 3 then
+							if (me:GetSkillLevel("Fabao")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的御器突破了。"));me:AddModifier("Skills_Base_3");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行御器的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 4 then
+							if (me:GetSkillLevel("FightSkill")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的术法突破了。"));me:AddModifier("Skills_Base_4");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行术法的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 5 then
+							if (me:GetSkillLevel("Barrier")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的护体突破了。"));me:AddModifier("Skills_Base_5");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行护体的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 6 then
+							if (me:GetSkillLevel("Fight")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的战斗突破了。"));me:AddModifier("Skills_Base_6");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行战斗的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 7 then
+							if (me:GetSkillLevel("Qi")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的气感突破了。"));me:AddModifier("Skills_Base_7");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行气感的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 8 then
+							if (me:GetSkillLevel("SocialContact")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的处事突破了。"));me:AddModifier("Skills_Base_8");
+							else 
+							me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行处事的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 9 then
+							if (me:GetSkillLevel("Medicine")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的炼丹突破了。"));me:AddModifier("Skills_Base_9");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行炼丹的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 10 then
+							if (me:GetSkillLevel("Cooking")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的烹饪突破了。"));me:AddModifier("Skills_Base_10");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行烹饪的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 11 then
+							if (me:GetSkillLevel("Building")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的版筑突破了。"));me:AddModifier("Skills_Base_11");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行版筑的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+							elseif nR == 12 then
+							if (me:GetSkillLevel("Farming")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的农事突破了。"));me:AddModifier("Skills_Base_12");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行农事的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 13 then
+							if (me:GetSkillLevel("Mining")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+							me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的金石突破了。"));me:AddModifier("Skills_Base_13");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行金石的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 14 then
+							if (me:GetSkillLevel("Art")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的雅艺突破了。"));me:AddModifier("Skills_Base_14");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行雅艺的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 15 then
+							if (me:GetSkillLevel("Manual")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的炼器突破了。"));me:AddModifier("Skills_Base_15");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行炼器的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						elseif nR == 16 then
+							if (me:GetSkillLevel("Zhen")) <= (me:GetProperty("PotentialOfBasepracticeAddValue") * 1 + 19 + me:GetAge() * 0.1 + me:GetLuck() * 0.1 + me:GetPhysique() * 0.1 + me:GetIntelligence() * 0.1 + me:GetPerception() * 0.1 + me:GetCharisma() * 0.1 + 60 / me:GetAge() ) then 
+								me:AddMsg(XT("特殊灵气滋润[NAME]的身体，[IT]的阵法突破了。"));me:AddModifier("Skills_Base_16");
+							else 
+								me:AddMsg(XT("[NAME]似乎感觉到了自己身体的极限，特殊灵气无法继续帮助[NAME]进行阵法的突破了。"));me:AddModifier("Skills_shouyuan_2");
+							end
+						end
+					else 
+						me:AddMsg(XT("这的特殊灵气因为[NAME]资质的原因，最终没有被完全吸入[IT]的身体中。"));
+					end;
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>箓法殿获取功法</Display>
+				<RuleType>GetGong</RuleType>
+				<OKResult>
+					<![CDATA[
+					if 
+					me:CheckFeature("Nihilism_Born") == true or
+					me:CheckFeature("Nihilism_Adult") == true or
+					me:CheckFeature("Nihilism_Special") == true or
+					me:CheckFeature("Nihilism_SoulsMasterBorn") == true or
+					me:CheckFeature("Nihilism_SoulsMasterAdult") == true or
+					me:CheckFeature("Nihilism_SoulsMasterSpecial") == true then 
+						if me:GetGongName() == "Gong_Nihilism_None" then
+							me:AddMsg("因为[NAME]的身份，其可以多获得一份功法。");
+							local N = me:RandomInt(1,4)
+							if N == 1 then
+							WorldLua:UnlockRandomGong(1);
+							me:AddMsg(XT("[NAME]取得了一门功法，随之功法化作一道光飞回了门派。"));
+							elseif N == 2 then
+							WorldLua:UnlockRandomGong(2);
+							me:AddMsg(XT("[NAME]取得了一门功法，随之功法化作一道光飞回了门派。"));
+							elseif N == 3 then
+							WorldLua:UnlockRandomGong(3);
+							me:AddMsg(XT("[NAME]取得了一门功法，随之功法化作一道光飞回了门派。"));
+							else
+							WorldLua:UnlockRandomGong(4);
+							me:AddMsg(XT("[NAME]取得了一门功法，随之功法化作一道光飞回了门派。"));
+							end
+						else
+							me:AddMsg("[NAME]刚刚准备尝试去拿取功法，一只手便将[IT]托起，[IT]十分惊讶，回头看去，只见一名看不清面容的人在其身后，但不知怎的，[IT]能知道对方在笑。");
+							me:AddMsg("“竟然有着与我同源的血脉，这份传承可以继承下去了。”");
+							me:AddMsg("[NAME]惊诧不已，[IT]与对方竟然是同一血脉！");
+							me:AddMsg("[NAME]尊敬道：“请问前辈您是？”");
+							me:AddMsg("对方笑了笑，单手在[IT]面前一挥，虚无古城包含虚无神殿的全貌呈现在眼前。");
+							me:AddMsg("牠淡声道：“这座城是我的分身一手打造，如今找到传承者，我的这具分身也可以收回了。”");
+							me:AddMsg("神尊分身打量着[NAME]，似乎颇为满意。");
+							me:AddMsg("[NAME]不知所措，一时间竟然愣在原地。");
+							me:AddMsg("牠道：“那这具分身所学传承，也一手传给你吧。”");
+							me:AddMsg("[NAME]面对如此大礼，只能够深鞠一躬表达对这位前辈的尊敬");
+							me:AddMsg("牠微微一笑道：“勿要分神，这就传授给你。”");
+							me:AddMsg("只见神尊分身单手一挥，一道金光进入[NAME]的神识之中，[IT]感觉脑中海量信息涌来，一时间竟然昏了过去。");
+							me:UnLockGong("Gong_Nihilism_None");
+							me.npcObj:LeaveFlying();
+							me.npcObj:LeaveMapExplore();
+							me.npcObj.PropertyMgr:RebornNpc(me.npcObj);
+							me.npcObj.JobEngine:ClearJob();
+							me.npcObj:LeaveFlying();
+							me.npcObj.PropertyMgr:AddAge(-(me:GetAge()-6));
+							if me.npcObj.LuaHelper:CheckFeature("GongNihilism_MagicZTB") == true then
+								me.npcObj.PropertyMgr:RemoveFeature("GongNihilism_MagicZTB");
+							end
+							me.npcObj.PropertyMgr.Practice:Up2Disciple("Gong_Nihilism_None");
+							me.npcObj.LuaHelper:AddTitle("虚无神殿殿主","虚无神尊的传人，虚无神殿的继承者。",4);
+						end
+					end
+					me:AddMsg(XT("[NAME]觉得门派需要获取新的功法给弟子们使用，于是前往岁月典阁获取功法去了。"));
+					local N = me:RandomInt(1,4)
+					if N == 1 then
+					WorldLua:UnlockRandomGong(1);
+					me:AddMsg(XT("[NAME]取得了一门功法，随之功法化作一道光飞回了门派。"));
+					elseif N == 2 then
+					WorldLua:UnlockRandomGong(2);
+					me:AddMsg(XT("[NAME]取得了一门功法，随之功法化作一道光飞回了门派。"));
+					elseif N == 3 then
+					WorldLua:UnlockRandomGong(3);
+					me:AddMsg(XT("[NAME]取得了一门功法，随之功法化作一道光飞回了门派。"));
+					else
+					WorldLua:UnlockRandomGong(4);
+					me:AddMsg(XT("[NAME]取得了一门功法，随之功法化作一道光飞回了门派。"));
+					end
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<RuleType>Bye</RuleType>
+				<OKResult>
+					me:AddMsg(XT("[NAME]突然不想进城，于是原路返回了。"));
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+</List></Stories>

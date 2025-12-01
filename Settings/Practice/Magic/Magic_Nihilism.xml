@@ -1,0 +1,87 @@
+<Magics><List>
+	<Magic Name="GongNihilism_MagicKSS" Type="Class">
+		<DisplayName>控神术</DisplayName>
+		<Desc>烬灭归墟诀中传承的绝学，可直接锁闭他人神识，再次释放可重新打开。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<Ani>LJST2</Ani>
+		<Kind>Good</Kind>
+		<Param1>1</Param1>
+		<Penalty>-1</Penalty>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>GongNihilism_MagicKSS</ClassName>
+		<ShowInPAttacker>1</ShowInPAttacker>
+		<TargetDesc>请选择一个目标</TargetDesc>
+	</Magic>
+
+	<Magic Name="GongNihilism_MagicSMJ" Type="Class">
+		<DisplayName>噬灭诀</DisplayName>
+		<Desc>烬灭归墟诀中传承的绝学，可吞噬目标近乎所有能力，被吞噬者则会因此噬灭，化为一枚烬灭归墟结晶。</Desc>
+		<Icon>res\Sprs\ui\icon_dinglu01</Icon>
+		<Kind>Good</Kind>
+		<Param1>1</Param1>
+		<Penalty>-1</Penalty>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>chuangong1</Ani>
+		<ClassName>GongNihilism_MagicSMJ</ClassName>
+		<MaxArea>64</MaxArea>
+		<ShowInPAttacker>1</ShowInPAttacker>
+		<TargetDesc>请选择一个目标</TargetDesc>
+	</Magic>
+
+	<Magic Name="GongNihilism_MagicSHS">
+		<DisplayName>搜魂术</DisplayName>
+		<Desc>对弥留中的角色使用，能够使小人心甘情愿地托孤给施法者他的功法秘籍或者其他知识。在凶煞之地施展会提高获取信息的概率。</Desc>
+		<Icon>res\Sprs\ui\icon_souhun01</Icon>
+		<Kind>Good</Kind>
+		<Param1>1</Param1>
+		<Penalty>-1</Penalty>
+		<CheckFlag>FLAG_SeachSoul</CheckFlag>
+		<CMD>SeachSoul</CMD>
+		<SelectType>DieStay</SelectType>
+		<ShowInPAttacker>1</ShowInPAttacker>
+	</Magic>
+
+	<Magic Name="GongNihilism_MagicCLZ" Type="Class">
+		<DisplayName>创灵咒</DisplayName>
+		<Desc>烬灭归墟诀中传承的绝学，可创造出百万金丹级别的栈客投影，实力为本体的九成，当其灵力降低至10000点以下后，投影便会消散。</Desc>
+		<Icon>res\Sprs\ui\icon_kuilei01</Icon>
+		<Kind>Good</Kind>
+		<Param1>1</Param1>
+		<Penalty>-1</Penalty>
+		<SelectMode>None</SelectMode>
+		<Ani>chuangong1</Ani>
+		<ClassName>GongNihilism_MagicCLZ</ClassName>
+	</Magic>
+
+	<Magic Name="GongNihilism_MagicZTB" Type="Class">
+		<DisplayName>遮天变</DisplayName>
+		<Desc>烬灭归墟诀中传承的绝学，可以真仙之身存于世间。</Desc>
+		<Icon>res/Sprs/ui/icon_tihu01</Icon>
+		<Kind>Good</Kind>
+		<Param1>1</Param1>
+		<Penalty>-1</Penalty>
+		<SelectMode>None</SelectMode>
+		<Ani>chuangong1</Ani>
+		<ClassName>GongNihilism_MagicZTB</ClassName>
+	</Magic>
+
+	<Magic Name="GongNihilism_Magic_GHJ" Type="Class">
+		<DisplayName>归魂诀</DisplayName>
+		<Desc>烬灭归墟诀中传承的绝学，可复活一名角色。</Desc>
+		<Icon>res\Sprs\ui\icon_dinglu01</Icon>
+		<Kind>Good</Kind>
+		<Param1>1</Param1>
+		<Penalty>-1</Penalty>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>chuangong1</Ani>
+		<ClassName>GongNihilism_Magic_GHJ</ClassName>
+		<MaxArea>64</MaxArea>
+		<ShowInPAttacker>1</ShowInPAttacker>
+		<TargetDesc>请选择一个目标</TargetDesc>
+	</Magic>
+
+</List></Magics>

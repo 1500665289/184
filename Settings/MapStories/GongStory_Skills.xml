@@ -1,0 +1,36 @@
+﻿<Stories><List>	
+	<Story Name="GongNihilism_MagicZTB"  Parent="BaseFillingStory">
+		<DisplayName>遮天变</DisplayName>
+		<Desc>遮蔽天机以得逍遥，或以真仙之姿展露于天道之前。</Desc>
+		<Selections>
+			<li>
+				<Display>运行大法</Display>
+				<OKResult>
+					<![CDATA[
+					if me:CheckFeature("GongNihilism_MagicZTB") == true  then
+						me.npcObj.PropertyMgr:RemoveFeature("GongNihilism_MagicZTB");
+						me:AddMsg("[NAME]逆运遮天大法，回归了天道的监管。");
+					else 
+						me.npcObj.PropertyMgr:AddFeature("GongNihilism_MagicZTB");
+						me:AddMsg("[NAME]正运遮天大法，屏蔽了天道的监管。");
+					end
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="GongNihilism_MagicSMJ"  Parent="BaseFillingStory">
+		<DisplayName>噬灭诀</DisplayName>
+		<Desc>最终在噬灭诀的影响下，其慢慢凝结成一枚结晶……</Desc>
+		<Selections>
+			<li>
+				<Display>确认</Display>
+				<OKResult>
+					me:DropAwardItem("Item_Nihilism_Stone",1);
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+</List></Stories>

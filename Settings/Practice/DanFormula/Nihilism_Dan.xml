@@ -1,0 +1,11 @@
+<DanFormulas><List>
+
+	<Dan Name="Item_Dan_Nihilism">
+		<Normal>0</Normal>
+		<ItemName>Item_Dan_Nihilism</ItemName>
+		<Level>10000</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+
+</List></DanFormulas>

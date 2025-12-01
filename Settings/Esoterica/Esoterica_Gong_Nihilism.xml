@@ -1,0 +1,542 @@
+﻿<Esotericas><List>
+	<Esoterica Name="GongNihilism_Magic_KSS">
+		<DisplayName>控神术</DisplayName>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>控神摄魂，掌神识之力。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n控神术[/color][/size]</EffectDesc>
+		<Magics>
+			<li>GongNihilism_MagicKSS</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="GongNihilism_Magic_SMJ">
+		<DisplayName>噬灭诀</DisplayName>
+		<Icon>res\Sprs\ui\icon_dinglu01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>噬魂灭体，夺生灵之力。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n噬灭诀[/color][/size]</EffectDesc>
+		<Magics>
+			<li>GongNihilism_MagicSMJ</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="GongNihilism_Magic_SHS">
+		<DisplayName>搜魂术</DisplayName>
+		<Icon>res\Sprs\ui\icon_souhun01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>搜魂逐魄，掠所学之秘。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n搜魂术[/color][/size]</EffectDesc>
+		<Magics>
+			<li>GongNihilism_MagicSHS</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="GongNihilism_Magic_CLZ">
+		<DisplayName>创灵咒</DisplayName>
+		<Icon>res\Sprs\ui\icon_dinglu01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>构魂造灵，创分身之灵。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n创灵咒[/color][/size]</EffectDesc>
+		<Magics>
+			<li>GongNihilism_MagicCLZ</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Magic_ZTB">
+		<DisplayName>遮天变</DisplayName>
+		<Icon>res\Sprs\ui\icon_tihu01</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>遮天庇道，隐天地之威。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n遮天变[/color][/size]</EffectDesc>
+		<Magics>
+			<li>GongNihilism_MagicZTB</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Magic_GHJ">
+		<DisplayName>归魂诀</DisplayName>
+		<Icon>res\Sprs\ui\icon_dinglu01</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>搜天觅地，昭在世之魂。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得神通：\n归魂诀[/color][/size]</EffectDesc>
+		<Magics>
+			<li>GongNihilism_Magic_GHJ</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_a1">
+		<DisplayName>寰宇符册</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>记载所有原版符咒的秘册。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]解锁 符图：\n原版所有符图[/color][/size]</EffectDesc>
+		<Spells>
+			<li>Spell_MoveSpeed1</li>
+			<li>Spell_TempLow1</li>
+			<li>Spell_TempHigh1</li>
+			<li>Spell_ReadNovel</li>
+			<li>Spell_MoveSpeed2</li>
+			<li>Spell_RecoveryPower</li>
+			<li>Spell_VisionRadius</li>
+			<li>Spell_Fatigue</li>
+			<li>Spell_Nutrition</li>
+			<li>Spell_Nutrition1</li>
+			<li>Spell_Hide</li>
+			<li>Spell_Happy</li>
+			<li>Spell_LunHui_ShenShen</li>
+			<li>Spell_TempLow2</li>
+			<li>Spell_TempHigh2</li>
+			<li>Spell_Intelligence</li>
+			<li>Spell_Fight</li>
+			<li>Spell_GlobalEfficiency</li>
+			<li>Spell_MadeQualityAddValue</li>
+			<li>Spell_Yield</li>
+			<li>Spell_Treatment</li>
+			<li>Spell_MindState1</li>
+			<li>Spell_DeepPracticeSpeedSpecialCoefficient1</li>
+			<li>Spell_MindState2</li>
+			<li>Spell_MindState2_LunHui</li>
+			<li>Spell_SpeedOfMindStateCoefficientByMoods</li>
+			<li>Spell_DeepPracticeSpeedSpecialCoefficient2</li>
+			<li>Spell_WorldMapFlySpeed</li>
+			<li>Spell_FabaoMake_SuccessRateAddV</li>
+			<li>Spell_FabaoMake_LingInheritRateAddV</li>
+			<li>Spell_DanMake_SuccessRateAddV</li>
+			<li>Spell_DanMake_YieldAddP</li>
+			<li>Spell_Fu</li>
+			<li>Spell_Lu</li>
+			<li>Spell_Shou</li>
+			<li>Spell_Shield1</li>
+			<li>Spell_Shield2</li>
+			<li>Spell_Shield_Jin</li>
+			<li>Spell_Shield_Mu</li>
+			<li>Spell_Shield_Shui</li>
+			<li>Spell_Shield_Huo</li>
+			<li>Spell_Shield_Tu</li>
+			<li>Spell_FaBao1</li>
+			<li>Spell_FaBao2</li>
+			<li>Spell_FaBao3</li>
+			<li>Spell_FaBao4</li>
+			<li>Spell_FightSkill1</li>
+			<li>Spell_FightSkill2</li>
+			<li>Spell_FightSkill3</li>
+			<li>Spell_FightSkill4</li>
+			<li>Spell_TongTian1</li>
+			<li>Spell_TongTian2</li>
+			<li>Spell_TongTian3</li>
+			<li>Spell_JieTian1</li>
+			<li>Spell_GodPractice1</li>
+			<li>Spell_GodPractice2</li>
+			<li>Spell_GodPractice3</li>
+			<li>Spell_GodPractice4</li>
+		</Spells>
+	</Esoterica>
+	
+	<Esoterica Name="GongNihilism_Esoterica_a2">
+		<DisplayName>天道丹方</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>记载所有原版丹方的秘册。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 丹方：\n原版所有丹方[/color][/size]</EffectDesc>
+		<Dans>
+			<li>Dan_ReBorn_4</li>
+			<li>Dan_ReBorn</li>
+			<li>BasePracticeDrug</li>
+			<li>Dan_NoHunger1</li>
+			<li>LingCrystal</li>
+			<li>Dan_JingYuan</li>
+			<li>Dan_JingYuan2</li>
+			<li>Dan_JingYuan3</li>
+			<li>Dan_Ling</li>
+			<li>Dan_WuLingSan</li>
+			<li>Dan_Ling2</li>
+			<li>Dan_PracticeRate</li>
+			<li>Dan_PracticeSpeed</li>
+			<li>Dan_DredgeQi1</li>
+			<li>Dan_DredgeQi</li>
+			<li>Dan_CureJinDamage</li>
+			<li>Dan_CureMuDamage</li>
+			<li>Dan_CureShuiDamage</li>
+			<li>Dan_CureHuoDamage</li>
+			<li>Dan_CureTuDamage</li>
+			<li>Dan_CureFiveElementDamage</li>
+			<li>Dan_Restore</li>
+			<li>Dan_ExtremeLofty</li>
+			<li>Dan_HundredRefine</li>
+			<li>Dan_Happiness</li>
+			<li>Dan_NoHunger</li>
+			<li>Dan_NoHunger2</li>
+			<li>Dan_LostSoul</li>
+			<li>Dan_CalmDown</li>
+			<li>Dan_IncreaseLife1</li>
+			<li>Dan_IncreaseLife2</li>
+			<li>Dan_IncreaseLife3</li>
+			<li>Dan_IncreaseLife4</li>
+			<li>Dan_IncreaseLife5</li>
+			<li>Dan_IncreaseNeckCountdown1</li>
+			<li>Dan_IncreaseNeckCountdown2</li>
+			<li>Dan_SwordBall</li>
+			<li>Dan_Defense</li>
+			<li>Dan_Ling3</li>
+			<li>Dan_FiveBase1</li>
+			<li>Dan_FiveBase2</li>
+			<li>Dan_FiveBase3</li>
+			<li>Dan_FiveBase4</li>
+			<li>Dan_FiveBase5</li>
+			<li>Dan_FiveBaseFromLife</li>
+			<li>Dan_TreeEXP</li>
+			<li>Dan_Thin</li>
+			<li>Dan_Fat</li>
+			<li>Dan_FaceLock</li>
+			<li>Dan_FaceUnLock</li>
+			<li>Dan_FaceLock1</li>
+			<li>Dan_FaceLock2</li>
+			<li>Dan_FaceLock3</li>
+			<li>Dan_Soul1</li>
+			<li>Dan_Soul2</li>
+			<li>Dan_Soul3</li>
+			<li>Dan_Soul4</li>
+			<li>Dan_LingYuanZhong</li>
+			<li>Dan_LingYuanSha</li>
+			<li>Dan_ZhuLongDan1</li>
+			<li>Dan_LongDan1</li>
+			<li>Dan_FengDan1</li>
+			<li>Dan_QiZhi</li>
+			<li>Dan_Spring_LingZhi</li>
+			<li>Dan_Summer_LingZhi</li>
+			<li>Dan_Fall_LingZhi</li>
+			<li>Dan_Winter_LingZhi</li>
+			<li>Dan_Earth_LingZhi</li>
+			<li>Dan_WuQiNoHunger2</li>
+			<li>Dan_SanHuaHuangJing</li>
+		</Dans>
+	</Esoterica>
+	
+	<Esoterica Name="GongNihilism_Esoterica_a3">
+		<DisplayName>寰宇秘宝</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>记载原版所有秘宝的秘册。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 秘宝：\n原版所有秘宝[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>MiBaoFormula_WuDuZhuXianSword</li>
+			<li>MiBaoFormula_BaiLingZhanXianSword</li>
+			<li>MiBaoFormula_ShiErShaShenMoLingSha</li>
+			<li>MiBaoFormula_TianMoHuaXueShenDao</li>
+			<li>MiBaoFormula_YinHunZhu</li>
+			<li>MiBaoFormula_JiuTianYuanYangChi</li>
+			<li>MiBaoFormula_LongXinYinYangGui</li>
+			<li>MiBaoFormula_DaiShenZhu</li>
+			<li>MiBaoFormula_QiJueShenZhen</li>
+			<li>MiBaoFormula_XiXingShenSuo</li>
+			<li>MiBaoFormula_TaiYiFenGuangJian</li>
+			<li>MiBaoFormula_WuqiLeiFu</li>
+			<li>MiBaoFormula_JinFabao</li>
+			<li>MiBaoFormula_MuFabao</li>
+			<li>MiBaoFormula_ShuiFabao</li>
+			<li>MiBaoFormula_HuoFabao</li>
+			<li>MiBaoFormula_TuFabao</li>
+			<li>MiBaoFormula_JinLianShenZuo</li>
+			<li>MiBaoFormula_TunLingShenJian</li>
+			<li>MiBaoFormula_ShenNongDing</li>
+			<li>MiBaoFormula_QingNingFeiYu</li>
+			<li>MiBaoFormula_YuanShenXinJian</li>
+			<li>MiBaoFormula_ZhuXianJian</li>
+			<li>MiBaoFormula_LuXianJian</li>
+			<li>MiBaoFormula_XianXianJian</li>
+			<li>MiBaoFormula_JueXianJian</li>
+			<li>MiBaoFormula_TianLangDing</li>
+			<li>MiBaoFormula_TianShu</li>
+			<li>MiBaoFormula_TianQuan</li>
+			<li>MiBaoFormula_TianJi</li>
+			<li>MiBaoFormula_TianXuan</li>
+			<li>MiBaoFormula_YuHeng</li>
+			<li>MiBaoFormula_KaiYang</li>
+			<li>MiBaoFormula_YaoGuang</li>
+			<li>MiBaoFormula_KuiHuaShenJian</li>
+			<li>MiBaoFormula_ZhenWuDangMoShenJian</li>
+			<li>MiBaoFormula_ZiXiaoChi</li>
+		</Fabaos>
+	</Esoterica>
+	
+	
+	<Esoterica Name="GongNihilism_Esoterica_b1">
+		<DisplayName>归墟·炼气</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握炼气级别的归墟之力。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高炼气级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_Qi</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_c1">
+		<DisplayName>烬灭·炼气</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握炼气级别的烬灭之力。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高炼气级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_Qi</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_b2">
+		<DisplayName>归墟·结丹</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握结丹级别的归墟之力。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高结丹级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_Dan1</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_c2">
+		<DisplayName>烬灭·结丹</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握结丹级别的烬灭之力。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高结丹级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_Dan1</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_b3">
+		<DisplayName>归墟·金丹</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握金丹级别的归墟之力。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高金丹级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_Dan2</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_c3">
+		<DisplayName>烬灭·金丹</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握金丹级别的烬灭之力。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高金丹级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_Dan2</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_b4">
+		<DisplayName>归墟·元神</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握元神级别的归墟之力。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高元神级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_God</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_c4">
+		<DisplayName>烬灭·元神</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握元神级别的烬灭之力。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高元神级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_God</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_b5">
+		<DisplayName>归墟·真仙</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握真仙级别的归墟之力。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高真仙级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_God2</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_Esoterica_c5">
+		<DisplayName>烬灭·真仙</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>掌握真仙级别的烬灭之力。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]提高真仙级别的属性[/color][/size]</EffectDesc>
+		<Modifier>Gong_Nihilism_God2</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_GodHealthSkill">
+		<DisplayName>归墟还元</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>归墟还元，回万灵之气。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 秘术：\n归墟还元[/color][/size]</EffectDesc>
+		<Skills>
+			<li>GongNihilism_GodHealthSkill</li>
+		</Skills>
+	</Esoterica>
+
+	<Esoterica Name="GongNihilism_GodSheildSkill">
+		<DisplayName>烬灭之盾</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>烬灭归墟，引天地之怜。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 秘术：\n烬灭之盾[/color][/size]</EffectDesc>
+		<Skills>
+			<li>GongNihilism_GodSheildSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="GongNihilism_GodDamageSkill">
+		<DisplayName>烬灭归墟</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>烬灭归墟，引天地之恸。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 秘术：\n烬灭归墟[/color][/size]</EffectDesc>
+		<Skills>
+			<li>GongNihilism_GodDamageSkill</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="GongNihilism_GodSpell">
+		<DisplayName>烬灭神符</DisplayName>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>解锁烬灭归墟符的符图。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]解锁 符图：\n烬灭归墟符[/color][/size]</EffectDesc>
+		<Spells>
+			<li>Spell_Nihilism</li>
+		</Spells>
+	</Esoterica>
+	
+	<Esoterica Name="GongNihilism_GodDan">
+		<DisplayName>烬灭神丹</DisplayName>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>习得烬灭神丹的丹方。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 丹方：\n烬灭神丹[/color][/size]</EffectDesc>
+		<Dans>
+			<li>Item_Dan_Nihilism</li>
+		</Dans>
+	</Esoterica>
+	
+	<Esoterica Name="GongNihilism_GodFabao">
+		<DisplayName>烬灭神器</DisplayName>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>习得烬灭神器的制作方法。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Hide>2</Hide>
+		<EffectDesc>[size=10][color=#D06508]习得 秘宝：\n烬灭归墟剑[/color][/size]</EffectDesc>
+		<Fabaos>
+			<li>Item_MiBao_Nihilism</li>
+		</Fabaos>
+	</Esoterica>
+
+</List></Esotericas>

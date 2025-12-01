@@ -1,0 +1,89 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_Nihilism_None"><!--功法ID-->
+		<DisplayName>烬灭归墟诀</DisplayName><!--功法显示名字-->
+		<Desc>神尊为使得分身能为此界天道所容而创造的功法，历经十六雷劫补全其身而得逆天神力。</Desc>
+		<SelectDesc>此功法神乎其技，只需修行便可横行于世间，是否进行修炼？</SelectDesc>
+		<FiveBaseNeed>10,10,10,10,10</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Hide>3</Hide>
+		<Skill> <!--飞升后可用技能--><!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Stages>
+			<Stage Name="Stage1" Level="3"><!--炼气期为Level=“1-3"-->
+					<DisplayName>锻心凝烬</DisplayName>
+				<Desc>以天劫锻心，以凝其力。</Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>神雷锻心</DisplayName>
+						<Desc>[color=#D06508]以雷劫锻护心之力，补全身体之缺。[/color]</Desc>
+						<ThunderValue>100000</ThunderValue>
+						<NeckCountdown>100000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Qi</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6"><!--结丹期为Level=“3-6"-->
+				<DisplayName>锻尸凝烬</DisplayName>
+				<Desc>以天劫锻三尸，以强仙躯。</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>雷锻三尸</DisplayName>
+						<Desc>[color=#D06508]以雷劫锻烬灭之力，补全身体之缺。[/color]</Desc>
+						<ThunderValue>300000</ThunderValue>
+						<NeckCountdown>300000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage3" Level="9"><!--金丹期为Level=“7-9"-->
+				<DisplayName>锻烬凝神</DisplayName>
+				<Desc>以雷劫之力锻烬灭之力，以凝元神。</Desc>
+				<Value>3000000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>神雷锻烬</DisplayName>
+						<Desc>[color=#D06508]以雷劫锻烬灭之力，补全身体之缺。[/color]</Desc>
+						<ThunderValue>3000000</ThunderValue>
+						<NeckCountdown>3000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_Dan2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage4" Level="12"><!--元神期为Level=“10-12"-->
+				<DisplayName>烬灭归墟</DisplayName>
+				<Desc>以烬灭之力凝聚真仙之体，以三神劫锻体，以成归墟之体。</Desc>
+				<Value>30000000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>神雷锻烬</DisplayName>
+						<Desc>[color=#D06508]以雷劫锻烬灭之力，补全身体之缺。[/color]</Desc>
+						<ThunderValue>30000000</ThunderValue>
+						<NeckCountdown>30000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_God</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="God">
+						<DisplayName>烬灭归墟</DisplayName>
+						<Desc>[color=#D06508]以神雷之力，补全身体之缺，成归墟之体。[/color]</Desc>
+						<ThunderValue>9000000000</ThunderValue>
+						<NeckCountdown>9000000000</NeckCountdown>
+						<AddModifier>Gong_Nihilism_God2</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+		</Stages>
+	</Gong>
+</List></Gongs>

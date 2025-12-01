@@ -1,0 +1,22 @@
+<MoodDefs><List>
+	<Mood Name="GongNihilism_MagicCLZ">
+		<DisplayName>栈客投影</DisplayName>
+		<Desc>栈主亲邀，怎能不助其一臂之力？</Desc>
+		<StoryDesc>栈主亲邀，怎能不助其一臂之力？</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<StackRatio>0.6</StackRatio>
+		<Value>100000</Value>
+		<Duration>0</Duration>
+	</Mood>
+
+	<Mood Name="GongNihilism_Magic_GHJ">
+		<DisplayName>复活</DisplayName>
+		<Desc>我复活啦！我复活啦！！</Desc>
+		<StoryDesc>我复活啦！我复活啦！！</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<StackRatio>0.6</StackRatio>
+		<Value>500</Value>
+		<Duration>3</Duration>
+	</Mood>
+
+</List></MoodDefs>
